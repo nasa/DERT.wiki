@@ -73,19 +73,23 @@ There are a number of defaults defined in the dert.properties file. This file is
 DERT is written in Java and uses several third party libraries for rendering, cartographic projection, file access, and lighting. These C libraries are wrapped with the Java Native Interface. See the [software design](https://github.com/nasa/DERT/blob/master/dert/doc/DERT_SoftwareDesign.pdf) for more information.
 
 
-###Acknowledgements:
+###Acknowledgements
 
-####Funding:
+####Original Concept
+
+* Viz Team, Intelligent Robotics Group, NASA Ames Research Center
+
+####Funding
 
 * Mars Reconnaissance Orbiter Project (MRO)
 
-####Advice, Preliminary Testing, and Feedback:
+####Advice, Preliminary Testing, and Feedback
 
 * Malin Space Science Systems (MSSS)
 * NASA Intelligent Systems Antares Team
 * NASA Intelligent Systems MapMakers Team
 
-####Software techniques developed for and funded by:
+####Software techniques Developed For and Funded By
 
 * Applied Information Systems Research Program (AISRP)
 * Phoenix Mars Lander Project (PML)
@@ -93,7 +97,7 @@ DERT is written in Java and uses several third party libraries for rendering, ca
 * Mars Science Laboratory Project (MSL)
 * Lunar Atmosphere and Dust Environment Explorer Project (LADEE)
 
-####Software support libraries (open source):
+####Software Support Libraries (Open Source)
 
 * Rendering: Ardor3D, JOGL - Ardor Labs, JogAmp
 * Lighting: SPICE - NASA Navigation and Ancillary Information Facility (NAIF)
