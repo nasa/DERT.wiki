@@ -23,7 +23,7 @@ DERT simulates the DTM as a virtual world, attempting to stay true to dimension,
 
 The term Digital Terrain Model refers to the combination of regularly sampled digital terrain elevation data, a Digital Elevation Model (DEM), with one or more co-registered orthogonally projected digital image overlays, or "ortho-images". Such models are typically generated photogrammetrically from orbital imagery, or directly from orbital lidar and radar altimetry data. Available data sets include those from NASA planetary missions such as Mars Reconnaissance Orbiter (MRO), Mars Global Surveyor (MGS), and Lunar Reconnaissance Orbiter (LRO), as well as those from the Landsat and Shuttle Radar Topography terrestrial missions.
 
-To maintain DERT's interactivity, DTMs must be converted into a multi-resolution file structure called a "Landscape". LayerFactory, a companion application, is provided for this purpose. A Landscape is a directory of co-registered layers, each of which is of a multi-resolution tiled raster pyramid. This pyramid consists of a quad-tree of tiles representing a raster file. Each branch of the quad-tree contains a tile covering one quarter of the area of its parent and at 4 times the detail.
+To maintain DERT's interactivity, DTMs must be converted into a multi-resolution file structure called a *landscape*. A landscape is a directory of co-registered layers, each of which contains a tiled raster pyramid. This pyramid consists of a quad-tree of tiles representing a raster file. Each branch of the quad-tree contains a tile covering one quarter of the area of its parent and at 4 times the detail. *LayerFactory*, a companion application, is provided to create landscape layer pyramids.
 
 DERT creates its virtual world from a landscape. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering.
 
@@ -42,6 +42,10 @@ DERT is available for Mac OS X and Linux platforms provided they meet the follow
 Download the latest release for your operating system [here](Download) and unzip the file.  You may place the resulting installation directory anywhere but keep its contents intact. The path to DERT should not contain any spaces. Edit the *dert* script file to set the Java path and/or change the [memory allocation](#memAlloc).
 
 DERT may be installed in a central location for multiple users. Put the installation directory in the user's path.
+
+####GDAL - Geospatial Data Abstraction Library
+
+Install GDAL if you plan to be building landscapes.  This software is very useful for reading file metadata, file alignment, cropping and other data preparation tasks.
 
 ###Documentation
 
