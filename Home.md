@@ -9,9 +9,7 @@ DERT was developed by the Autonomous Systems and Robotics Area of the Intelligen
 
 DERT was funded by the MRO mission and developed in collaboration with members of the MRO Context Camera (CTX) science team. DERT is licensed under the NASA Open Source Agreement (NOSA).
 
-The term Digital Terrain Model refers to the combination of regularly sampled digital terrain elevation data, a Digital Elevation Model (DEM), with one or more co-registered orthogonally projected digital image overlays, or "ortho-images". Such models are typically generated photogrammetrically from orbital imagery, or directly from orbital lidar and radar altimetry data. Available data sets include those from NASA planetary missions such as Mars Reconnaissance Orbiter (MRO), Mars Global Surveyor (MGS), and Lunar Reconnaissance Orbiter (LRO), as well as those from the Landsat and Shuttle Radar Topography terrestrial missions.
-
-DERT employs a virtual world to display the DTM. In addition to visualization DERT provides:
+DERT displays the DTM as a virtual world. The user may freely navigate throughout this world, viewing the terrain from any viewpoint. In addition to visualization DERT provides:
 
 * Measurement tools for distance, slope, area, and volume
 * Positioning of artificial and solar light
@@ -23,14 +21,16 @@ DERT employs a virtual world to display the DTM. In addition to visualization DE
 * Through-the-lens view from a camera positioned on the terrain surface
 * Terrain height exaggeration
 
+The term Digital Terrain Model refers to the combination of regularly sampled digital terrain elevation data, a Digital Elevation Model (DEM), with one or more co-registered orthogonally projected digital image overlays, or "ortho-images". Such models are typically generated photogrammetrically from orbital imagery, or directly from orbital lidar and radar altimetry data. Available data sets include those from NASA planetary missions such as Mars Reconnaissance Orbiter (MRO), Mars Global Surveyor (MGS), and Lunar Reconnaissance Orbiter (LRO), as well as those from the Landsat and Shuttle Radar Topography terrestrial missions.
+
 To maintain DERT's interactivity, DTMs must be converted into a multi-resolution file structure called a "Landscape". LayerFactory, a companion application, is provided for this purpose. A Landscape is a directory of co-registered layers, each of which is of a multi-resolution tiled raster pyramid. This pyramid consists of a quad-tree of tiles representing a raster file. Each branch of the quad-tree contains a tile covering one quarter of the area of its parent and at 4 times the detail.
 
 DERT creates its virtual world from a landscape. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering.
 
-DERT is available for Mac OS X and Linux platforms.  It is written in Java and uses several third party libraries for rendering, cartographic projection, file access, and lighting. These C libraries are wrapped with the Java Native Interface.
-
 ## System Requirements
 
+DERT is available for Mac OS X and Linux platforms.
+ 
 * Mac OS X (10.7 or later) or Linux Red Hat 6
 * 64 bit Java (1.6 or later)
 * At least 2G of RAM
@@ -51,11 +51,9 @@ A user guide is distributed with the build.
 
 ## Usage
 
-To execute DERT on a Mac with Java 1.7 or later double-click on the dert application or run the dert script found in the directory.
-
-To execute DERT on a Mac with Java 1.6 only, run the dert script found in the directory.
-
-To execute DERT on Linux, run the dert script.  See the user guide for instructions.
+*Mac with Java 1.7 or later: Double-click on the dert app icon or run the dert script found in the installation directory.
+*Mac with Java 1.6 only: Run the dert script found in the installation directory.
+*Linux: Run the dert script found in the installation directory.
 
 To execute LayerFactory run the layerfactory script found in the dert directory. See the user guide for a description of parameters.
 
@@ -69,5 +67,10 @@ To change the Mac app, right-click on dert.app, select "Show Package Contents" f
 
 ## Preferences
 
-There are a number of properties (defaults) defined in the dert.properties file. This file is used by both DERT and LayerFactory.  Changes to this file require restarting the application. The dert.properties file can be found in the installation directory on Linux and in
-the dert.app/Contents/Java directory on the Mac.
+There are a number of defaults defined in the dert.properties file. This file is used by both DERT and LayerFactory.  Changes to this file require restarting the application. The dert.properties file can be found in the installation directory on Linux and in
+the dert.app/Contents/Java sub-directory on the installation directory on the Mac.
+
+
+## Software Design
+
+DERT is written in Java and uses several third party libraries for rendering, cartographic projection, file access, and lighting. These C libraries are wrapped with the Java Native Interface. See the [software design](https://github.com/nasa/DERT/blob/master/dert/doc/DERT_SoftwareDesign.pdf) for more information.
