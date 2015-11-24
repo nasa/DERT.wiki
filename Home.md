@@ -1,5 +1,5 @@
 
-![](https://github.com/nasa/DERT/blob/master/dert/html/images/dert_small.png)
+![](dert/html/images/dert_small.png)
 
 ##Desktop Exploration of Remote Terrain
 
