@@ -1,5 +1,5 @@
 
-![](../../../tree/master/dert/html/images/dert_small.png)
+![](../../tree/master/dert/html/images/dert_small.png)
 
 ##Desktop Exploration of Remote Terrain
 
