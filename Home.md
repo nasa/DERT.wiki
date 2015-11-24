@@ -51,9 +51,9 @@ A user guide is distributed with the build.
 
 ## Usage
 
-*Mac with Java 1.7 or later: Double-click on the dert app icon or run the dert script found in the installation directory.
-*Mac with Java 1.6 only: Run the dert script found in the installation directory.
-*Linux: Run the dert script found in the installation directory.
+* Mac with Java 1.7 or later: Double-click on the dert app icon or run the dert script found in the installation directory.
+* Mac with Java 1.6 only: Run the dert script found in the installation directory.
+* Linux: Run the dert script found in the installation directory.
 
 To execute LayerFactory run the layerfactory script found in the dert directory. See the user guide for a description of parameters.
 
