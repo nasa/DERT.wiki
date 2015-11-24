@@ -27,7 +27,7 @@ To maintain DERT's interactivity, DTMs must be converted into a multi-resolution
 
 DERT creates its virtual world from a landscape. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering.
 
-DERT is available for Mac OS X and Linux platforms.  It is written in Java and uses several third party libraries for rendering, cartographic projection, file access, and lighting. These libraries are written in C and wrapped with the Java Native Interface.
+DERT is available for Mac OS X and Linux platforms.  It is written in Java and uses several third party libraries for rendering, cartographic projection, file access, and lighting. These C libraries are wrapped with the Java Native Interface.
 
 ## System Requirements
 
