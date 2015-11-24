@@ -39,7 +39,7 @@ DERT is available for Mac OS X and Linux platforms provided they meet the follow
 
 ###Installation
 
-Download the latest release for your operating system [here](download.html) and unzip the file.  You may place the resulting directory anywhere but keep its contents intact. The path to DERT should not contain any spaces. Edit the dert script file to set the Java path and/or change the [memory allocation](#memAlloc).
+Download the latest release for your operating system [here](Download) and unzip the file.  You may place the resulting directory anywhere but keep its contents intact. The path to DERT should not contain any spaces. Edit the dert script file to set the Java path and/or change the [memory allocation](#memAlloc).
 
 DERT may be installed in a central location for multiple users. Put the dert directory in the user's path.
 
