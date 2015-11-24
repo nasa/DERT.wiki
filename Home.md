@@ -27,7 +27,7 @@ To maintain DERT's interactivity, DTMs must be converted into a multi-resolution
 
 DERT creates its virtual world from a landscape. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering.
 
-## System Requirements
+###System Requirements
 
 DERT is available for Mac OS X and Linux platforms.
  
@@ -37,17 +37,17 @@ DERT is available for Mac OS X and Linux platforms.
 * OpenGL 2
 * 3 button mouse (see user guide for Mac trackpad instructions)
 
-## Installation
+###Installation
 
 Download the latest build for your operating system and unzip the file.  You may place the resulting directory anywhere but keep its contents intact. The path to DERT should not contain any spaces. Edit the dert script file to set the Java path and/or change the [memory allocation](#memAlloc).
 
 DERT may be installed in a central location for multiple users. Put the dert directory in the user's path.
 
-## Documentation
+###Documentation
 
 A user guide is available [here](https://github.com/nasa/dert/blob/master/dert/doc/DERT_UserGuide.pdf) and also distributed with the release.
 
-## Usage
+###Usage
 
 * Mac with Java 1.7 or later: Double-click on the dert app icon or run the dert script found in the installation directory.
 * Mac with Java 1.6 only: Run the dert script found in the installation directory.
@@ -56,35 +56,38 @@ A user guide is available [here](https://github.com/nasa/dert/blob/master/dert/d
 To execute LayerFactory run the layerfactory script found in the dert directory. See the user guide for a description of parameters.
 
 
-## <a name="memAlloc"/>Memory Allocation
+###<a name="memAlloc"/>Memory Allocation
 
 The maximum memory allocation for DERT is 2 GB and LayerFactory is set to 8 GB. Java will try to allocate this much virtual memory. The maximum memory can be modified by changing MAX_MEM in the dert and layerfactory scripts.
 
 To change the Mac app, right-click on dert.app, select "Show Package Contents" from the context menu. Open the Contents directory and double-click on Info.plist to edit. Open JVMOptions and change the -Xmx memory option. Save.
 
 
-## Preferences
+###Preferences
 
 There are a number of defaults defined in the dert.properties file. This file is used by both DERT and LayerFactory.  Changes to this file require restarting the application. The dert.properties file can be found in the installation directory on Linux and in
 the dert.app/Contents/Java sub-directory on the installation directory on the Mac.
 
 
-## Software Design
+###Software Design
 
 DERT is written in Java and uses several third party libraries for rendering, cartographic projection, file access, and lighting. These C libraries are wrapped with the Java Native Interface. See the [software design](https://github.com/nasa/DERT/blob/master/dert/doc/DERT_SoftwareDesign.pdf) for more information.
 
 
-## Acknowledgements:
+###Acknowledgements:
 
-Funding:
+####Funding:
+
     Mars Reconnaissance Orbiter Project (MRO)
 
-Advice, Preliminary Testing, and Feedback:
+####Advice, Preliminary Testing, and Feedback:
+
     Malin Space Science Systems (MSSS)
     NASA Intelligent Systems Antares Team
     NASA Intelligent Systems MapMakers Team
 
-Software techniques developed for and funded by:
+####Software techniques developed for and funded by:
+
     Applied Information Systems Research Program (AISRP)
     Phoenix Mars Lander Project (PML)
     Mars Reconnaissance Orbiter Project (MRO)
