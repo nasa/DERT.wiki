@@ -9,7 +9,7 @@ DERT was developed by the Autonomous Systems and Robotics Area of the Intelligen
 
 DERT was funded by the MRO mission and developed in collaboration with members of the MRO Context Camera (CTX) science team. DERT is licensed under the NASA Open Source Agreement (NOSA).
 
-DERT displays the DTM as a virtual world. The user may freely navigate throughout this world, viewing the terrain from any viewpoint. In addition to visualization DERT provides:
+DERT displays the DTM as a virtual world. Using a mouse, the user may freely navigate throughout this world, viewing the terrain from any viewpoint. In addition to visualization, DERT provides:
 
 * Measurement tools for distance, slope, area, and volume
 * Positioning of artificial and solar light
@@ -29,7 +29,7 @@ DERT creates its virtual world from a landscape. As the user navigates through t
 
 ###System Requirements
 
-DERT is available for Mac OS X and Linux platforms.
+DERT is available for Mac OS X and Linux platforms provided they meet the following requirements:
  
 * Mac OS X (10.7 or later) or Linux Red Hat 6
 * 64 bit Java (1.6 or later)
@@ -39,7 +39,7 @@ DERT is available for Mac OS X and Linux platforms.
 
 ###Installation
 
-Download the latest build for your operating system and unzip the file.  You may place the resulting directory anywhere but keep its contents intact. The path to DERT should not contain any spaces. Edit the dert script file to set the Java path and/or change the [memory allocation](#memAlloc).
+Download the latest release for your operating system [here](download.html) and unzip the file.  You may place the resulting directory anywhere but keep its contents intact. The path to DERT should not contain any spaces. Edit the dert script file to set the Java path and/or change the [memory allocation](#memAlloc).
 
 DERT may be installed in a central location for multiple users. Put the dert directory in the user's path.
 
