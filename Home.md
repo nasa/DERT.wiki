@@ -14,7 +14,7 @@ DERT simulates the DTM as a virtual world, attempting to stay true to dimension,
 * Measurement tools for distance, slope, area, and volume
 * Positioning of artificial and solar light
 * Shadows
-* Layering of multiple ortho-images with adjustable transparency
+* Layering of multiple images overlays with adjustable transparency
 * Landmarks
 * Terrain profile
 * Cutting plane with terrain difference map
