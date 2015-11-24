@@ -65,8 +65,7 @@ To change the Mac app, right-click on dert.app, select "Show Package Contents" f
 
 ###Preferences
 
-There are a number of defaults defined in the dert.properties file. This file is used by both DERT and LayerFactory.  Changes to this file require restarting the application. The dert.properties file can be found in the installation directory on Linux and in
-the dert.app/Contents/Java sub-directory on the installation directory on the Mac.
+There are a number of defaults defined in the dert.properties file. This file is used by both DERT and LayerFactory.  Changes to this file require restarting the application. In the Linux distribution, the dert.properties file is located in the installation directory. In the Mac OSX distribution look in *dert.app/Contents/Java* in the installation directory.
 
 
 ###Software Design
