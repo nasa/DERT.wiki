@@ -39,15 +39,13 @@ DERT is available for Mac OS X and Linux platforms.
 
 ## Installation
 
-Download the latest build for your operating system and unzip the file.  You may place the resulting directory anywhere but keep its contents intact. The path to DERT should not contain any spaces.
-
-You may edit the dert script file to set the Java path and/or change the memory allocation.
+Download the latest build for your operating system and unzip the file.  You may place the resulting directory anywhere but keep its contents intact. The path to DERT should not contain any spaces. Edit the dert script file to set the Java path and/or change the [memory allocation](#memAlloc).
 
 DERT may be installed in a central location for multiple users. Put the dert directory in the user's path.
 
 ## Documentation
 
-A user guide is distributed with the build.
+A user guide is available [here](https://github.com/nasa/dert/blob/master/dert/doc/DERT_UserGuide.pdf) and also distributed with the release.
 
 ## Usage
 
@@ -58,7 +56,7 @@ A user guide is distributed with the build.
 To execute LayerFactory run the layerfactory script found in the dert directory. See the user guide for a description of parameters.
 
 
-## Memory Allocation
+## <a name="memAlloc"/>Memory Allocation
 
 The maximum memory allocation for DERT is 2 GB and LayerFactory is set to 8 GB. Java will try to allocate this much virtual memory. The maximum memory can be modified by changing MAX_MEM in the dert and layerfactory scripts.
 
