@@ -91,7 +91,7 @@ DERT is written in Java and uses several third party libraries for rendering, ca
 * NASA Intelligent Systems Antares Team
 * NASA Intelligent Systems MapMakers Team
 
-####Software techniques Developed For and Funded By
+####Software Technique Funding
 
 * Applied Information Systems Research Program (AISRP)
 * Phoenix Mars Lander Project (PML)
