@@ -1,3 +1,6 @@
+
+![](https://github.com/nasa/DERT/blob/master/dert/html/images/dert_small.png)
+
 # Desktop Exploration of Remote Terrain
 
 Desktop Exploration of Remote Terrain (DERT) is a viewer for exploring large digital terrain models (DTM) in 3D. DTMs generally consist of a digital elevation model (DEM) and one or more co-registered ortho-images. These data sets have been collected by NASA planetary missions such as Mars Reconnaissance Orbiter, Mars Global Surveyor, and Lunar Reconnaissance Orbiter (LRO) as well as the Landsat and Shuttle Radar Topography terrestrial missions.
