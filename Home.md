@@ -43,9 +43,7 @@ Download the latest release for your operating system [here](Download) and unzip
 
 DERT may be installed in a central location for multiple users. Put the installation directory in the user's path.
 
-####GDAL - Geospatial Data Abstraction Library
-
-Install GDAL if you plan to be building landscapes.  This software is very useful for reading file metadata, file alignment, cropping and other data preparation tasks.
+Install the Geospatial Data Abstraction Library (GDAL) if you plan to be building landscapes.  This software is very useful for reading file metadata, file alignment, cropping and other data preparation tasks. You can find it [here](http://www.gdal.org).
 
 ###Documentation
 
