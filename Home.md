@@ -93,3 +93,10 @@ DERT is written in Java and uses several third party libraries for rendering, ca
 * Mars Reconnaissance Orbiter Project (MRO)
 * Mars Science Laboratory Project (MSL)
 * Lunar Atmosphere and Dust Environment Explorer Project (LADEE)
+
+####Software support libraries (open source):
+
+* Rendering: Ardor3D, JOGL - Ardor Labs, JogAmp
+* Lighting: SPICE - NASA Navigation and Ancillary Information Facility (NAIF)
+* Cartographic Projection: Proj.4 - Gerald Evenden
+* GeoTIFF File Access: libTIFF - Sam Leffler
