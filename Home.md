@@ -78,18 +78,18 @@ DERT is written in Java and uses several third party libraries for rendering, ca
 
 ####Funding:
 
-    Mars Reconnaissance Orbiter Project (MRO)
+*Mars Reconnaissance Orbiter Project (MRO)
 
 ####Advice, Preliminary Testing, and Feedback:
 
-    Malin Space Science Systems (MSSS)
-    NASA Intelligent Systems Antares Team
-    NASA Intelligent Systems MapMakers Team
+*Malin Space Science Systems (MSSS)
+*NASA Intelligent Systems Antares Team
+*NASA Intelligent Systems MapMakers Team
 
 ####Software techniques developed for and funded by:
 
-    Applied Information Systems Research Program (AISRP)
-    Phoenix Mars Lander Project (PML)
-    Mars Reconnaissance Orbiter Project (MRO)
-    Mars Science Laboratory Project (MSL)
-    Lunar Atmosphere and Dust Environment Explorer Project (LADEE)
+*Applied Information Systems Research Program (AISRP)
+*Phoenix Mars Lander Project (PML)
+*Mars Reconnaissance Orbiter Project (MRO)
+*Mars Science Laboratory Project (MSL)
+*Lunar Atmosphere and Dust Environment Explorer Project (LADEE)
