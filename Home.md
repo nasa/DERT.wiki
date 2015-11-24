@@ -99,3 +99,4 @@ DERT is written in Java and uses several third party libraries for rendering, ca
 * Lighting: SPICE - NASA Navigation and Ancillary Information Facility (NAIF)
 * Cartographic Projection: Proj.4 - Gerald Evenden
 * GeoTIFF File Access: libTIFF - Sam Leffler
+* Persistence: XStream - Joe Walnes and the XStream Committers
