@@ -5,11 +5,13 @@
 
 Desktop Exploration of Remote Terrain (DERT) is a software tool for exploring large Digital Terrain Models (DTMs) in 3D. It aids in understanding topography and spatial relationships of terrain features, as well as performing simple analysis tasks relevant to the planetary science community.
 
+DERT was developed by the Autonomous Systems and Robotics Area of the Intelligent Systems Division at NASA Ames Research Center. It leverages techniques implemented for science support applications provided to a number of NASA missions including Phoenix Mars Lander (PML) and Mars Science Laboratory (MSL).
+
+DERT was funded by the MRO mission and developed in collaboration with members of the MRO Context Camera (CTX) science team. DERT is licensed under the NASA Open Source Agreement (NOSA).
+
 The term Digital Terrain Model refers to the combination of regularly sampled digital terrain elevation data, a Digital Elevation Model (DEM), with one or more co-registered orthogonally projected digital image overlays, or "ortho-images". Such models are typically generated photogrammetrically from orbital imagery, or directly from orbital lidar and radar altimetry data. Available data sets include those from NASA planetary missions such as Mars Reconnaissance Orbiter (MRO), Mars Global Surveyor (MGS), and Lunar Reconnaissance Orbiter (LRO), as well as those from the Landsat and Shuttle Radar Topography terrestrial missions.
 
-DERT was written at the NASA Ames Research Center in the Intelligent Systems Division leveraging techniques from science support applications implemented for a number of NASA missions including Phoenix Lander and Mars Science Laboratory. DERT itself was funded by the Mars Reconnaissance Orbiter mission and developed in collaboration with members of the MRO Context Camera (CTX) science team. DERT is licensed under the NASA Open Source Agreement (NOSA).
-
-DERT employs a virtual world to display the DTM. It attempts to stay true to the data in scale and color. In addition to visualization DERT provides:
+DERT employs a virtual world to display the DTM. In addition to visualization DERT provides:
 
 * Measurement tools for distance, slope, area, and volume
 * Positioning of artificial and solar light
@@ -21,9 +23,9 @@ DERT employs a virtual world to display the DTM. It attempts to stay true to the
 * Through-the-lens view from a camera positioned on the terrain surface
 * Terrain height exaggeration
 
-To maintain DERT's interactivity, DTMs must be converted into a multi-resolution file structure called a "Landscape". LayerFactory, a companion application, is provided for this purpose. A Landscape is a directory of co-registered layers, each of which is of a multi-resolution tiled raster pyramid.This pyramid consists of a quad-tree of tiles representing a raster file. Each branch of the quad-tree contains a tile covering one quarter of the area of its parent and at 4 times the detail.
+To maintain DERT's interactivity, DTMs must be converted into a multi-resolution file structure called a "Landscape". LayerFactory, a companion application, is provided for this purpose. A Landscape is a directory of co-registered layers, each of which is of a multi-resolution tiled raster pyramid. This pyramid consists of a quad-tree of tiles representing a raster file. Each branch of the quad-tree contains a tile covering one quarter of the area of its parent and at 4 times the detail.
 
-DERT creates its virtual world from a landscape. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tiles are stitched together at their edges before rendering.
+DERT creates its virtual world from a landscape. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering.
 
 DERT is available for Mac OS X and Linux platforms.  It is written in Java and uses several third party libraries for rendering, cartographic projection, file access, and lighting. These libraries are written in C and wrapped with the Java Native Interface.
 
@@ -37,11 +39,11 @@ DERT is available for Mac OS X and Linux platforms.  It is written in Java and u
 
 ## Installation
 
-Download the latest build for your operating system and unzip the file.  You may place the resulting directory anywhere but keep its contents intact.
+Download the latest build for your operating system and unzip the file.  You may place the resulting directory anywhere but keep its contents intact. The path to DERT should not contain any spaces.
 
 You may edit the dert script file to set the Java path and/or change the memory allocation.
 
-DERT may be installed in a central location for multiple users. Put the dert directory in the user's path. The path to dert should not contain any spaces.
+DERT may be installed in a central location for multiple users. Put the dert directory in the user's path.
 
 ## Documentation
 
