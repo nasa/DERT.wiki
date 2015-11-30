@@ -87,7 +87,7 @@ DERT is written in Java and uses several third party libraries for rendering, ca
 
 ####Advice, Preliminary Testing, and Feedback
 
-* Malin Space Science Systems (MSSS)
+* MRO Context Camera Science Team
 * NASA Intelligent Systems Antares Team
 * NASA Intelligent Systems MapMakers Team
 
