@@ -27,6 +27,8 @@ To maintain DERT's interactivity, DTMs must be converted into a multi-resolution
 
 DERT creates its virtual world from a landscape. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering.
 
+![](http://byss.arc.nasa.gov/dert/dert.m4v)
+
 ###System Requirements
 
 DERT is available for Mac OS X and Linux platforms provided they meet the following requirements:
