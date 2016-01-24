@@ -12,13 +12,13 @@ DERT was funded by the Mars Reconnaissance Orbiter (MRO) mission and developed i
 DERT simulates the DTM as a virtual world, attempting to stay true to dimension, light, and color. Using a mouse, the user may freely navigate throughout this world, viewing the terrain from any viewpoint. In addition to visualization, DERT provides:
 
 * Measurement tools for distance, slope, area, and volume
-* Positioning of artificial and solar light
+* Artificial and solar light with positioning feature
 * Shadows
-* Layering of multiple image overlays with adjustable transparency
+* Multiple orthoimage overlays with adjustable transparency
 * Landmarks
 * Terrain profile
 * Cutting plane with terrain difference map
-* Through-the-lens view from a camera positioned on the terrain surface
+* Through-the-lens view from a camera located on the terrain surface
 * Terrain height exaggeration
 
 The term Digital Terrain Model refers to the combination of regularly sampled digital terrain elevation data, a Digital Elevation Model (DEM), with one or more co-registered orthogonally projected digital image overlays, or "ortho-images". Such models are typically generated photogrammetrically from orbital imagery, or directly from orbital lidar and radar altimetry data. Available data sets include those from NASA planetary missions such as Mars Reconnaissance Orbiter (MRO), Mars Global Surveyor (MGS), and Lunar Reconnaissance Orbiter (LRO), as well as those from the Landsat and Shuttle Radar Topography terrestrial missions.
