@@ -57,7 +57,7 @@ A user guide is available [here](https://github.com/nasa/dert/blob/master/dert/d
 * Mac with Java 1.6 only: Run the dert script found in the installation directory.
 * Linux: Run the dert script found in the installation directory.
 
-To execute LayerFactory run the _layerfactory_ script found in the dert directory. See the user guide for a description of parameters.
+To execute LayerFactory run the _layerfactory_ script found in the installation directory. See the user guide for a description of parameters.
 
 
 ###<a name="memAlloc"/>Memory Allocation
