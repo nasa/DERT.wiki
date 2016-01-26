@@ -45,7 +45,7 @@ Download the latest release for your operating system [here](Download) and unzip
 
 DERT may be installed in a central location for multiple users. Put the installation directory in the user's path.
 
-Install the Geospatial Data Abstraction Library (GDAL) if you plan to be building landscapes.  This software is very useful for reading file metadata, file alignment, cropping and other data preparation tasks. You can find it [here](http://www.gdal.org).
+Install the Geospatial Data Abstraction Library (GDAL) if you plan to build landscapes.  This software is very useful for reading file metadata, file alignment, cropping and other data preparation tasks. You can find it [here](http://www.gdal.org).
 
 ###Documentation
 
@@ -57,7 +57,7 @@ A user guide is available [here](https://github.com/nasa/dert/blob/master/dert/d
 * Mac with Java 1.6 only: Run the dert script found in the installation directory.
 * Linux: Run the dert script found in the installation directory.
 
-To execute LayerFactory run the layerfactory script found in the dert directory. See the user guide for a description of parameters.
+To execute LayerFactory run the _layerfactory_ script found in the dert directory. See the user guide for a description of parameters.
 
 
 ###<a name="memAlloc"/>Memory Allocation
