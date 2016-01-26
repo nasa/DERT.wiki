@@ -1,8 +1,8 @@
-### Current release: 1.0 Alpha 15
+### Current release: 1.0 Beta 0
 
-[Linux](http://byss.arc.nasa.gov/dert/dert_1.0a15_linux.zip) (161 MB)
+[Mac OSX](http://byss.arc.nasa.gov/dert/dert_1.0b0_osx.zip) (662 MB)
 
-[Mac OSX](http://byss.arc.nasa.gov/dert/dert_1.0a15_osx.zip) (161 MB)
+[Linux](http://byss.arc.nasa.gov/dert/dert_1.0b0_linux.zip) (662 MB)
 
 ### Example Landscapes
 
@@ -16,8 +16,8 @@
 
 [Upheaval Dome](http://byss.arc.nasa.gov/dert/UpheavalDome.zip) (1.8 GB)
 
-### Last release: 1.0 Alpha 14
+### Last release: 1.0 Alpha 15
 
-[Linux](http://byss.arc.nasa.gov/dert/dert_1.0a14_linux.zip) (161 MB)
+[Mac OSX](http://byss.arc.nasa.gov/dert/dert_1.0a15_osx.zip) (657 MB)
 
-[Mac OSX](http://byss.arc.nasa.gov/dert/dert_1.0a14_osx.zip) (161 MB)
+[Linux](http://byss.arc.nasa.gov/dert/dert_1.0a15_linux.zip) (657 MB)
