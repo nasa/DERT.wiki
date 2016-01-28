@@ -29,6 +29,8 @@ DERT creates its virtual world from a landscape. As the user navigates through t
 
 See an example of DERT [here](Examples).
 
+DTMs from the Mars Reconnaissance Orbiter HiRISE instrument can be found [here](http://hirise.lpl.arizona.edu/dtm/index.php?page=1).
+
 ###System Requirements
 
 DERT is available for Mac OS X and Linux platforms provided they meet the following requirements:
