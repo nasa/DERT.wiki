@@ -29,8 +29,6 @@ DERT creates its virtual world from a landscape. As the user navigates through t
 
 See an example of DERT [here](Examples).
 
-DTMs from the Mars Reconnaissance Orbiter HiRISE instrument can be found [here](http://hirise.lpl.arizona.edu/dtm/index.php?page=1).
-
 ###System Requirements
 
 DERT is available for Mac OS X and Linux platforms provided they meet the following requirements:
@@ -77,6 +75,17 @@ There are a number of defaults defined in the dert.properties file. This file is
 ###Software Design
 
 DERT is written in Java and uses several third party libraries for rendering, cartographic projection, file access, and lighting. These C libraries are wrapped with the Java Native Interface. See the [software design](https://github.com/nasa/DERT/blob/master/dert/doc/DERT_SoftwareDesign.pdf) for more information.
+
+
+###DTM Resources
+
+DTMs from the Mars Reconnaissance Orbiter HiRISE instrument can be found [here](http://hirise.lpl.arizona.edu/dtm/index.php?page=1).
+
+NASA Ames Stereo Pipeline (ASP), a suite of tools that can be used to build DTMs from stereo imagery, can be found [here](http://ti.arc.nasa.gov/tech/asr/intelligent-robotics/ngt/stereo/).
+
+Additional [MRO data sets](http://wwwpds.wustl.edu/missions/mro/default.htm) as well as [Lunar Reconnaissance Orbiter (LRO) data sets](http://pds-geosciences.wustl.edu/missions/lro/default.htm) are at the NASA Planetary Data System Geosciences Node.
+
+SRTM and Landsat data sets can be found at [USGS EarthExplorer](http://earthexplorer.usgs.gov).
 
 
 ###Acknowledgements
