@@ -1,8 +1,8 @@
-### Current release: 1.0 Beta 3
+### Current release: 1.0 Beta 4
 
-[Mac OSX](http://byss.arc.nasa.gov/dert/dert_1.0b3_osx.zip) (575 MB)
+[Mac OSX](http://byss.arc.nasa.gov/dert/dert_1.0b4_osx.zip) (575 MB)
 
-[Linux](http://byss.arc.nasa.gov/dert/dert_1.0b3_linux.zip) (575 MB)
+[Linux](http://byss.arc.nasa.gov/dert/dert_1.0b4_linux.zip) (575 MB)
 
 ### Example Landscapes
 
@@ -18,6 +18,6 @@
 
 ### Last release: 1.0 Beta 2
 
-[Mac OSX](http://byss.arc.nasa.gov/dert/dert_1.0b2_osx.zip) (575 MB)
+[Mac OSX](http://byss.arc.nasa.gov/dert/dert_1.0b3_osx.zip) (575 MB)
 
-[Linux](http://byss.arc.nasa.gov/dert/dert_1.0b2_linux.zip) (575 MB)
+[Linux](http://byss.arc.nasa.gov/dert/dert_1.0b3_linux.zip) (575 MB)
