@@ -113,8 +113,7 @@ SRTM and Landsat data sets can be found at [USGS EarthExplorer](http://earthexpl
 
 ####Software Support Libraries (Open Source)
 
-* Rendering: Ardor3D, JOGL - Ardor Labs, JogAmp
-* Lighting: SPICE - NASA Navigation and Ancillary Information Facility (NAIF)
-* Cartographic Projection: Proj.4 - Gerald Evenden
-* GeoTIFF File Access: libTIFF - Sam Leffler
-* Persistence: XStream - Joe Walnes and the XStream Committers
+* Rendering: Ardor3D, JOGL - Ardor Labs, JogAmp [link](http://www.jogamp.org)
+* Lighting: SPICE - NASA Navigation and Ancillary Information Facility (NAIF) [link](http://naif.jpl.nasa.gov)
+* Cartographic Projection: Proj.4 - Gerald Evenden [link] (https://github.com/OSGeo/proj.4/wiki)
+* GeoTIFF File Access: libTIFF - Sam Leffler [link] (http://www.remotesensing.org/libtiff)
