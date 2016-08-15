@@ -27,7 +27,7 @@ To maintain DERT's interactivity, DTMs must be converted into a multi-resolution
 
 DERT creates its virtual world from a landscape. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering.
 
-See an vides of DERT [here](Videos).
+See videos of DERT [here](Videos).
 
 ###System Requirements
 
@@ -85,6 +85,11 @@ NASA Ames Stereo Pipeline (ASP), a suite of tools that can be used to build DTMs
 Additional [MRO data sets](http://wwwpds.wustl.edu/missions/mro/default.htm) as well as [Lunar Reconnaissance Orbiter (LRO) data sets](http://pds-geosciences.wustl.edu/missions/lro/default.htm) are at the NASA Planetary Data System Geosciences Node.
 
 SRTM and Landsat data sets can be found at [USGS EarthExplorer](http://earthexplorer.usgs.gov).
+
+
+###Examples
+
+See examples of how to use DERT [here](Examples).
 
 
 ###Acknowledgements
