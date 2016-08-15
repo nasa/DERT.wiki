@@ -27,7 +27,7 @@ To maintain DERT's interactivity, DTMs must be converted into a multi-resolution
 
 DERT creates its virtual world from a landscape. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering.
 
-See an example of DERT [here](Examples).
+See an vides of DERT [here](Videos).
 
 ###System Requirements
 
