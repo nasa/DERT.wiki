@@ -34,7 +34,7 @@ See an example of DERT [here](Examples).
 DERT is available for Mac OS X and Linux platforms provided they meet the following requirements:
  
 * Mac OS X (10.7 or later) or Linux Red Hat 6
-* 64 bit Java (1.6 or later)
+* 64 bit Java (1.7 or later)
 * At least 2G of RAM
 * OpenGL 2
 * 3 button mouse (see user guide for Mac trackpad instructions)
@@ -54,7 +54,6 @@ A user guide is available [here](https://github.com/nasa/dert/blob/master/dert/d
 ###Usage
 
 * Mac with Java 1.7 or later: Double-click on the _dert_ app icon or run the _dert_ script found in the installation directory.
-* Mac with Java 1.6 only: Run the _dert_ script found in the installation directory.
 * Linux: Run the _dert_ script found in the installation directory.
 
 To execute LayerFactory run the _layerfactory_ script found in the installation directory. See the user guide for a description of parameters.
