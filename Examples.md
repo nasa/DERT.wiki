@@ -11,9 +11,8 @@ TBD
 
 3. Create the elevation layer:
 
-    ``landscapefactory -type=elevation -file=HiRISE-E_Mareotis_Tholus-DEM.tif -landscape=MareotisTholus -tilesize=128``
-
-    ``-missing=-100000`` 
+    ```landscapefactory  -type=elevation -file=HiRISE-E_Mareotis_Tholus-DEM.tif -landscape=MareotisTholus -tilesize=128
+    -missing=-100000``` 
 
 4. Create the orthoimage layer:
 
