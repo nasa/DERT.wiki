@@ -40,3 +40,17 @@ layerfactory –landscape=CandorChasma –file=contour.json –elevattrname=elev
 10.) Reopen CandorChasma in DERT. Open the surface and layers view and add the contour layer to the scene.
 
 [[images/CandorChasmaWithContour.png]]
+
+11.) Create a roughness map with [gdaldem] (http://www.gdal.org/gdaldem.html):
+~~~~
+gdaldem roughness DTEEC_001918-1735-001984-1735-U01.IMG roughness.tif
+~~~~
+
+12.) Create a roughness field layer:
+~~~~
+layerfactory –type=field –file=roughness.tif –tilesize=128 –landscape=CandorChasma
+~~~~
+
+13.) View CandorChasma in DERT. Add the roughness layer to the scene and change the color map to *default3*.
+
+[[images/CandorChasmaRoughness.png]]
