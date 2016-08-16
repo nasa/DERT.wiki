@@ -7,15 +7,13 @@
 3.) Create the elevation layer:
 
 ~~~~
-landscapefactory -type=elevation -file=HiRISE-E_Mareotis_Tholus-DEM.tif
-    -landscape=MareotisTholus -tilesize=128 -missing=-100000 
+landscapefactory -type=elevation -file=HiRISE-E_Mareotis_Tholus-DEM.tif -landscape=MareotisTholus -tilesize=128 -missing=-100000 
 ~~~~
 
 4.) Create the orthoimage layer:
 
 ~~~~
-landscapefactory -type=grayimage -file=HiRISE-E_Mareotis_Tholus-DRG.tif
-    -landscape=MareotisTholus -tilesize=128
+landscapefactory -type=grayimage -file=HiRISE-E_Mareotis_Tholus-DRG.tif -landscape=MareotisTholus -tilesize=128
 ~~~~
 
 5.) Run DERT and open the MareotisTholus landscape
@@ -24,4 +22,4 @@ landscapefactory -type=grayimage -file=HiRISE-E_Mareotis_Tholus-DRG.tif
 
 
 
-[[images/MareotisTholus.tiff]]
+[[images/MareotisTholus.png]]
