@@ -1,5 +1,7 @@
 [Download] (Download)
 
-### Examples
+[Videos] (Videos)
+
+## Examples
 
 [Ames Stereo Pipeline] (Ames-Stereo-Pipeline-Example)
