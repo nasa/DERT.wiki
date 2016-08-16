@@ -26,3 +26,17 @@ layerfactory -type=grayimage -file=DT1EA_001918_1735_001984_1735_U01.TIF -tilesi
 7.) Run DERT and select File>Open Landscape ..., navigate to the CandorChasma landscape, select it, and press *New Configuration*.
 
 [[images/CandorChasma.png]]
+
+8.) Create a contour file with [gdal_contour] (http://www.gdal.org/gdal_contour.html):
+~~~~
+gdal_contour –a elev –I 50 –f GeoJSON DTEEC_001918-1735-001984-1735-U01.IMG contour.json
+~~~~
+
+9.) Create a contour raster layer:
+~~~~
+layerfactory –landscape=CandorChasma –file=contour.json –elevattrname=elev –color=0,0,192,255
+~~~~
+
+10.) Reopen CandorChasma in DERT. Open the surface and layers view and add the contour layer to the scene.
+
+[[images/CandorChasmaWithContour.png]]
