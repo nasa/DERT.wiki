@@ -1,6 +1,6 @@
-[Download] (Download)
+**[Download] (Download)**
 
-[Videos] (Videos)
+**[Videos] (Videos)**
 
 **Examples**
 
