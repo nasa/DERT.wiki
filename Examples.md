@@ -2,4 +2,4 @@
 
 [Ames Stereo Pipeline] (Ames-Stereo-Pipeline-Example)
 
-[MRO HiRISE] (HiRISE-Example)
+[MRO HiRISE] (MRO-HiRISE-Example)
