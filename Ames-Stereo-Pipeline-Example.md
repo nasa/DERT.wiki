@@ -16,7 +16,7 @@ landscapefactory -type=elevation -file=HiRISE-E_Mareotis_Tholus-DEM.tif -landsca
 landscapefactory -type=grayimage -file=HiRISE-E_Mareotis_Tholus-DRG.tif -landscape=MareotisTholus -tilesize=128
 ~~~~
 
-5.) Run DERT and open the MareotisTholus landscape
+5.) Run DERT and select File>Open Landscape ..., navigate to the MareotisTholus landscape, select it, and press *New Configuration*.
 
 6.) Open the surface and layers view and configure the elevation map layer.
 
