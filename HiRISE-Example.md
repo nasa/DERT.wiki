@@ -1,2 +1,28 @@
 ## Candor Chasma
 
+The CandorChasma files are found at the HiRISE [website] (http://hirise.lpl.arizona.edu/dtm/dtm.php?ID=PSP_001918_1735).
+
+1.) Download the [DEM] (http://hirise.lpl.arizona.edu/PDS/DTM/PSP/ORB_001900_001999/PSP_001918_1735_PSP_001984_1735/DTEEC_001918_1735_001984_1735_U01.IMG) file.
+
+2.) Download the [orthoimage] (http://hirise.lpl.arizona.edu/PDS/DTM/PSP/ORB_001900_001999/PSP_001918_1735_PSP_001984_1735/PSP_001984_1735_RED_A_01_ORTHO.JP2) and [label] (http://hirise.lpl.arizona.edu/PDS/DTM/PSP/ORB_001900_001999/PSP_001918_1735_PSP_001984_1735/PSP_001984_1735_RED_A_01_ORTHO.LBL) files.
+
+3.) Convert the orthoimage to GeoTIFF with [gdal_translate] (http://www.gdal.org/gdal_translate.html) (see Appendix D in the DERT user guide for further information).
+~~~~
+gdal_translate –mo “AREA_OR_POINT=Point” PSP_001984_1735_RED_A_01_ORTHO.LBL PSP_001984_1735_RED_A_01_ORTHO.TIF
+~~~~
+
+4.) Create a directory called CandorChasma.
+
+5.) Create the elevation layer:
+~~~~
+layerfactory -type=elevation -file=DTEEC_001918_1735_001984_1735_U01.IMG -tilesize=128 -landscape=CandorChasma
+~~~~
+
+6.) Create the orthoimage layer (note the tile size is 4 times the elevation tile size):
+~~~~
+layerfactory -type=grayimage -file=DT1EA_001918_1735_001984_1735_U01.TIF -tilesize=512 -landscape=CandorChasma
+~~~~
+
+7.) Run DERT and select File>Open Landscape ..., navigate to the CandorChasma landscape, select it, and press *New Configuration*.
+
+[[images/CandorChasma.png]]
