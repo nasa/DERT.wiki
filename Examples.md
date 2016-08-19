@@ -6,4 +6,4 @@ These examples use GDAL.  You can download it [here](http://www.gdal.org).
 
 [MRO HiRISE] (MRO-HiRISE-Example)
 
-[MEX HRSC] (MEX-HRSC-Example)
+[MEX HRSC] (Mars-Express-HRSC-Example)
