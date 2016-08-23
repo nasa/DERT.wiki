@@ -2,7 +2,7 @@
 
 1.) Download the following data products:
 
-  [NAC_ROI_GDANOBRUHIA_E360N1028.IMG](http://lroc.sese.asu.edu/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_2001/DATA/BDR/NAC_ROI/NAC_ROI_GDANOBRUHIA_E360N1028.IMG)
+  [NAC_ROI_GDANOBRUHIA_E360N1028.IMG](http://lroc.sese.asu.edu/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_2001/DATA/BDR/NAC_ROI/GDANOBRUHIA/NAC_ROI_GDANOBRUHIA_E360N1028.IMG)
 
   [ldem_1024_30n_45n_090_120.img](http://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/cylindrical/img/ldem_1024_30n_45n_090_120.img)
 
