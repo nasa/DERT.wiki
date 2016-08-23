@@ -53,3 +53,4 @@ layerfactory -type=colorimage -file=h0380_0001_orthoimage.tif -tilesize=512 -lan
 
 11.) View the landscape in DERT.
 
+[[images/IusChasma.png]]
