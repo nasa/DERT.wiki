@@ -48,3 +48,5 @@ layerfactory -type=grayimage -file=NAC_ROI_GDANOBRUHIA_E360N1028.IMG -landscape=
 ~~~~
 
 8.) View the landscape with DERT.
+
+[[images/GiordanoBruno.png]]
