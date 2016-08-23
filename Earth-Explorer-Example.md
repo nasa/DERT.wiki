@@ -4,26 +4,70 @@
 
 2.) Zoom and pan until the peak fills your window. Click _Use Map_ under the Coordinates tab.
 
-3.) Go to the _Data Sets_ tab and select _SRTM Void Filled_ and _L8 OLI/TIRS_. Next select the _Results_ tab.
+3.) Go to the _Data Sets_ tab and select _NASA LPDAAC Collections > NASA SRTM (SRTM 3) Collections > NASA SRTM3 SRTMGL1_ and _Landsat Archive > L8 OLI/TIRS_. Next select the _Results_ tab.
 
 4.) View image footprints and download co-located or overlapping SRTM and LandSAT files.
 
-5.) If you have more than one DEM file, stitch them together:
+5.) Convert .hgt files to GeoTIFF with _gdal_translate_.
+
+6.) If you have more than one DEM file, stitch them together:
 ~~~~
-gdalwarp n27_e086_3arc_v2.tif n27_e087_3arc_v2.tif n28_e086_3arc_v2.tif n28_e087_3arc_v2.tif dem.tif
+gdalwarp N27E086.tif N27E087.tif N28E086.tif N28E087.tif dem.tif
 ~~~~
 
-6.) Untar the LandSAT file and create a color orthoimage.
+6.) Untar the LandSAT file and create a color orthoimage (use _gdalinfo_ to find minimum and maximum).
 ~~~~
-gdal_translate -scale LC81400412013315LGN00_B4.TIF red.tif
-gdal_translate -scale LC81400412013315LGN00_B3.TIF green.tif
-gdal_translate -scale LC81400412013315LGN00_B2.TIF blue.tif
-gdal_merge.py -separate -ot Byte red.tif green.tif blue.tif -o colorRGB.tif
+gdal_translate -scale 0 56159 0 255 -ot Byte LC81400412013315LGN00_B4.TIF red.tif
+gdal_translate -scale 0 54288 0 255 -ot Byte LC81400412013315LGN00_B3.TIF green.tif
+gdal_translate -scale 0 55258 0 255 -ot Byte LC81400412013315LGN00_B2.TIF blue.tif
+gdal_merge.py -separate red.tif green.tif blue.tif -o colorRGB.tif
 ~~~~
 
-7.) Sharpen with panchromatic band using [hsv_merge.py]().
+7.) Sharpen with panchromatic band using [hsv_merge.py](http://fwarmerdam.blogspot.com/2010/01/hsvmergepy.html).
 ~~~~
-gdal_translate -scale LC81400412013315LGN00_B8.TIF gray.tif
+gdal_translate -scale 0 56913 0 255 -ot Byte LC81400412013315LGN00_B8.TIF gray.tif
 gdalwarp -ts 15301 15621 -r bilinear colorRGB.tif colorRGBx2.tif
 ./hsv_merge.py colorRGBx2.tif gray.tif color.tif
+~~~~
+
+8.) Run gdalinfo on the color.tif and copy and paste the projection into ortho.prj. The file should look like the following:
+~~~~
+PROJCS["WGS 84 / UTM zone 45N",
+    GEOGCS["WGS 84",
+        DATUM["WGS_1984",
+            SPHEROID["WGS 84",6378137,298.257223563,
+                AUTHORITY["EPSG","7030"]],
+            AUTHORITY["EPSG","6326"]],
+        PRIMEM["Greenwich",0],
+        UNIT["degree",0.0174532925199433],
+        AUTHORITY["EPSG","4326"]],
+    PROJECTION["Transverse_Mercator"],
+    PARAMETER["latitude_of_origin",0],
+    PARAMETER["central_meridian",87],
+    PARAMETER["scale_factor",0.9996],
+    PARAMETER["false_easting",500000],
+    PARAMETER["false_northing",0],
+    UNIT["metre",1,
+        AUTHORITY["EPSG","9001"]],
+    AUTHORITY["EPSG","32645"]]
+
+~~~~
+
+9.) Project the DEM.
+~~~~
+gdalwarp -t_srs ortho.prj -r bilinear dem.tif proj_dem.tif
+~~~~
+
+10.) Crop the orthoimage and the DEM to the same physical area:
+~~~~
+gdal_translate -projwin 400767.927 3150907.5 595807.500 2986407.487 color.tif orthoimage.tif
+gdal_translate -projwin 400767.927 3150907.5 595807.500 2986407.487 proj_dem.tif proj_dem_cropped.tif
+~~~~
+
+11.) Create a landscape directory called MountEverest.
+
+12.) Create the layers:
+~~~~
+layerfactory -type=elevation -file=proj_dem_cropped.tif -landscape=MountEverest -tilesize=128
+layerfactory -type=colorimage -file=orthoimage.tif -landscape=MountEverest -tilesize=512
 ~~~~
