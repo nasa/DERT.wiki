@@ -55,7 +55,7 @@ PROJCS["WGS 84 / UTM zone 45N",
 
 10.) Project the DEM.
 ~~~~
-gdalwarp -t_srs ortho.prj -r bilinear dem.tif proj_dem.tif
+gdalwarp -t_srs ortho.prj -r bilinear -tr 60 60 dem.tif proj_dem.tif
 ~~~~
 
 11.) Crop the orthoimage and the DEM to the same physical area:
