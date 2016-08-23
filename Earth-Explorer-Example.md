@@ -15,22 +15,22 @@
 gdalwarp N27E086.tif N27E087.tif N28E086.tif N28E087.tif dem.tif
 ~~~~
 
-6.) Untar the LandSAT file and create a color orthoimage (use _gdalinfo_ to find minimum and maximum).
+7.) Untar the LandSAT file and create a color orthoimage (use _gdalinfo_ to find minimum and maximum).
 ~~~~
-gdal_translate -scale 0 56159 0 255 -ot Byte LC81400412013315LGN00_B4.TIF red.tif
-gdal_translate -scale 0 54288 0 255 -ot Byte LC81400412013315LGN00_B3.TIF green.tif
-gdal_translate -scale 0 55258 0 255 -ot Byte LC81400412013315LGN00_B2.TIF blue.tif
+gdal_translate -scale 0 56159 0 255 -ot Byte LC81400412016084LGN00_B4.TIF red.tif
+gdal_translate -scale 0 54288 0 255 -ot Byte LC81400412016084LGN00_B3.TIF green.tif
+gdal_translate -scale 0 55258 0 255 -ot Byte LC81400412016084LGN00_B2.TIF blue.tif
 gdal_merge.py -separate red.tif green.tif blue.tif -o colorRGB.tif
 ~~~~
 
-7.) Sharpen with panchromatic band using [hsv_merge.py](http://fwarmerdam.blogspot.com/2010/01/hsvmergepy.html).
+8.) Sharpen with panchromatic band using [hsv_merge.py](http://fwarmerdam.blogspot.com/2010/01/hsvmergepy.html).
 ~~~~
-gdal_translate -scale 0 56913 0 255 -ot Byte LC81400412013315LGN00_B8.TIF gray.tif
+gdal_translate -scale 0 56913 0 255 -ot Byte LC81400412016084LGN00_B8.TIF gray.tif
 gdalwarp -ts 15301 15621 -r bilinear colorRGB.tif colorRGBx2.tif
 ./hsv_merge.py colorRGBx2.tif gray.tif color.tif
 ~~~~
 
-8.) Run gdalinfo on the color.tif and copy and paste the projection into ortho.prj. The file should look like the following:
+9.) Run gdalinfo on the color.tif and copy and paste the projection into ortho.prj. The file should look like the following:
 ~~~~
 PROJCS["WGS 84 / UTM zone 45N",
     GEOGCS["WGS 84",
@@ -53,21 +53,21 @@ PROJCS["WGS 84 / UTM zone 45N",
 
 ~~~~
 
-9.) Project the DEM.
+10.) Project the DEM.
 ~~~~
 gdalwarp -t_srs ortho.prj -r bilinear dem.tif proj_dem.tif
 ~~~~
 
-10.) Crop the orthoimage and the DEM to the same physical area:
+11.) Crop the orthoimage and the DEM to the same physical area:
 ~~~~
 gdal_translate -projwin 400767.927 3150907.5 595807.500 2986407.487 color.tif orthoimage.tif
 gdal_translate -projwin 400767.927 3150907.5 595807.500 2986407.487 proj_dem.tif proj_dem_cropped.tif
 ~~~~
 
-11.) Create a landscape directory called MountEverest.
+12.) Create a landscape directory called MountEverest.
 
-12.) Create the layers:
+13.) Create the layers:
 ~~~~
 layerfactory -type=elevation -file=proj_dem_cropped.tif -landscape=MountEverest -tilesize=128
-layerfactory -type=colorimage -file=orthoimage.tif -landscape=MountEverest -tilesize=512
+layerfactory -type=colorimage -file=orthoimage.tif -landscape=MountEverest -tilesize=256
 ~~~~
