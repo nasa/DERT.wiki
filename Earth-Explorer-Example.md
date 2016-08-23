@@ -21,9 +21,9 @@ gdal_translate -scale LC81400412013315LGN00_B2.TIF blue.tif
 gdal_merge.py -separate -ot Byte red.tif green.tif blue.tif -o colorRGB.tif
 ~~~~
 
-7.) Sharpen with panchromatic band.
+7.) Sharpen with panchromatic band using [hsv_merge.py]().
 ~~~~
 gdal_translate -scale LC81400412013315LGN00_B8.TIF gray.tif
-gdalwarp -tr 15 15 -r bilinear colorRGB.tif colorRGBx2.tif
+gdalwarp -ts 15301 15621 -r bilinear colorRGB.tif colorRGBx2.tif
 ./hsv_merge.py colorRGBx2.tif gray.tif color.tif
 ~~~~
