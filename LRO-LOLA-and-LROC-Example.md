@@ -32,14 +32,14 @@ gdalwarp -t_srs ortho.prj -r bilinear -tr 19.2 19.2 ldem_1024_30n_45n_090_120.lb
 
 4.) Crop the DEM to cover the same physical area as the orthoimage (use _gdalinfo_ to find the bounds of the orthoimage):
 ~~~~
-gdal_translate -mo="AREA_OR_POINT=Point" -strict -a_nodata none -projwin -28477.2 1117780.8 28336.8 1063191.6 ldem_1024_30n_45n_090_120.tif ldem_1024_30n_45n_090_120_cropped.tif
+gdal_translate -mo="AREA_OR_POINT=Point" -strict -projwin -28477.2 1117780.8 28336.8 1063191.6 ldem_1024_30n_45n_090_120.tif ldem_1024_30n_45n_090_120_cropped.tif
 ~~~~
 
 5.) Create a landscape directory called GiordanoBrunoCrater.
 
 6.) Create the elevation layer:
 ~~~~
-layerfactory -type=elevation -file=ldem_1024_30n_45n_090_120_DEM.tif -landscape=GiordanoBrunoCrater -tilesize=128 -globe=moon
+layerfactory -type=elevation -file=ldem_1024_30n_45n_090_120_cropped.tif -landscape=GiordanoBrunoCrater -tilesize=128 -globe=moon
 ~~~~
 
 7.) Create the orthoimage layer:
