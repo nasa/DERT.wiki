@@ -44,7 +44,7 @@ layerfactory -type=elevation -file=ldem_1024_30n_45n_090_120_cropped.tif -landsc
 
 7.) Create the orthoimage layer:
 ~~~~
-layerfactory -type=grayimage -file=NAC_ROI_GDANOBRUHIA_E360N1028.IMG -landscape=GiordanoBrunoCrater -tilesize=512 -globe=moon
+layerfactory -type=grayimage -file=NAC_ROI_GDANOBRUHIA_E360N1028.IMG -landscape=GiordanoBrunoCrater -tilesize=2048 -globe=moon
 ~~~~
 
 8.) View the landscape with DERT.
