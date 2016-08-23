@@ -71,3 +71,7 @@ gdal_translate -projwin 441352.5 3121387.5 541912.5 2998507.5 proj_dem.tif proj_
 layerfactory -type=elevation -file=proj_dem_cropped.tif -landscape=MountEverest -tilesize=128
 layerfactory -type=colorimage -file=orthoimage.tif -landscape=MountEverest -tilesize=512
 ~~~~
+
+14.) View MountEverest in DERT.
+
+[[images/MountEverest.png]]
