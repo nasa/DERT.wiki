@@ -60,8 +60,8 @@ gdalwarp -t_srs ortho.prj -r bilinear -tr 60 60 dem.tif proj_dem.tif
 
 11.) Crop the orthoimage and the DEM to the same physical area:
 ~~~~
-gdal_translate -projwin 400767.927 3150907.5 595807.500 2986407.487 color.tif orthoimage.tif
-gdal_translate -projwin 400767.927 3150907.5 595807.500 2986407.487 proj_dem.tif proj_dem_cropped.tif
+gdal_translate -projwin 441352.5 3121387.5 541912.5 2998507.5 color.tif orthoimage.tif
+gdal_translate -projwin 441352.5 3121387.5 541912.5 2998507.5 proj_dem.tif proj_dem_cropped.tif
 ~~~~
 
 12.) Create a landscape directory called MountEverest.
@@ -69,5 +69,5 @@ gdal_translate -projwin 400767.927 3150907.5 595807.500 2986407.487 proj_dem.tif
 13.) Create the layers:
 ~~~~
 layerfactory -type=elevation -file=proj_dem_cropped.tif -landscape=MountEverest -tilesize=128
-layerfactory -type=colorimage -file=orthoimage.tif -landscape=MountEverest -tilesize=256
+layerfactory -type=colorimage -file=orthoimage.tif -landscape=MountEverest -tilesize=512
 ~~~~
