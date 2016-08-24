@@ -10,7 +10,7 @@
 
 5.) Select _Find Products_ and a _results_ link should appear for each type of product in the Products tab.
 
-6.) Select _results_ and download each file. For large numbers of files, you can download a list of URLs (.CSV format) and create a download script (using the curl command, for example).  At the time of this writing, the TNM Download Client corrupted the JPEG2000 files.
+6.) Select _results_ and download each file. For large numbers of files, you can download a list of URLs (.CSV format) and create a download script (using the curl command, for example).
 
 7.) Unzip the elevation files and mosaic multiple files together (if more than one).
 ~~~~
