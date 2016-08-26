@@ -56,3 +56,12 @@ gdalwarp -tr 8.0 8.0 -r bilinear proj_dem.tif proj_dem_8.tif
 ~~~~
 gdal_translate -strict -projwin -12509530.981 4343709.909 -12453864.981 4292020.909 proj_dem_8.tif proj_dem_8_cropped.tif
 ~~~~
+
+14.) Create a landscape directory called GrandCanyon and then create the layers.
+~~~~
+layerfactory -file=proj_dem_8_cropped.tif -landscape=GrandCanyon -type=elevation -tilesize=128
+layerfactory -file=ortho.tif -landscape=GrandCanyon -type=colorimage -tilesize=1024
+
+15.) View the landscape in DERT
+
+[[GrandCanyon.png]]
