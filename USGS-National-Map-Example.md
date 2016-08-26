@@ -61,7 +61,8 @@ gdal_translate -strict -projwin -12509530.981 4343709.909 -12453864.981 4292020.
 ~~~~
 layerfactory -file=proj_dem_8_cropped.tif -landscape=GrandCanyon -type=elevation -tilesize=128
 layerfactory -file=ortho.tif -landscape=GrandCanyon -type=colorimage -tilesize=1024
+~~~~
 
 15.) View the landscape in DERT
 
-[[GrandCanyon.png]]
+[[images/GrandCanyon.png]]
