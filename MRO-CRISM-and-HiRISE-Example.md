@@ -10,6 +10,7 @@
 
   [frt00008573_07_brchlj_mtr3.img](http://pds-geosciences.wustl.edu/mro/mro-m-crism-5-rdr-mptargeted-v1/mrocr_4001/browse/2007/2007_294/frt00008573/frt00008573_07_brchlj_mtr3.img)
 
+[[images/TerraCimmeria.png]]
   [frt00008573_07_brchlj_mtr3.lbl](http://pds-geosciences.wustl.edu/mro/mro-m-crism-5-rdr-mptargeted-v1/mrocr_4001/browse/2007/2007_294/frt00008573/frt00008573_07_brchlj_mtr3.lbl)
 
 2.) Convert the orthoimage to GeoTiff (see Appendix D in the DERT user guide for further information). 
