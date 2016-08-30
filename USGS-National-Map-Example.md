@@ -1,3 +1,5 @@
+The USGS [National Map] (http://nationalmap.gov/about.html) provides topographic information for the USA. Users may search, map, and download data products.
+
 ## Grand Canyon
 
 1.) Open the [USGS National Map Viewer](http://viewer.nationalmap.gov/basic/).
