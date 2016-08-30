@@ -1,3 +1,5 @@
+The [High Resolution Imaging Science Experiment (HiRISE)] (http://mars.nasa.gov/mro/mission/instruments/hirise/) rides aboard NASA's Mars Reconnaissance Orbiter. It is producing high resolution (1 meter/pixel) stereo images used to create digital elevation models and orthoimagery.
+
 ## Candor Chasma
 
 The CandorChasma files are found at the HiRISE [website] (http://hirise.lpl.arizona.edu/dtm/dtm.php?ID=PSP_001918_1735).
