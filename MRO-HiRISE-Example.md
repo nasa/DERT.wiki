@@ -10,7 +10,7 @@ The CandorChasma files are found at the HiRISE [website] (http://hirise.lpl.ariz
 
 3.) Convert the orthoimage to GeoTIFF with [gdal_translate] (http://www.gdal.org/gdal_translate.html) (see Appendix D in the DERT user guide for further information).
 ~~~~
-gdal_translate –mo “AREA_OR_POINT=Point” PSP_001984_1735_RED_A_01_ORTHO.LBL PSP_001984_1735_RED_A_01_ORTHO.TIF
+gdal_translate -mo “AREA_OR_POINT=Point” PSP_001984_1735_RED_A_01_ORTHO.LBL PSP_001984_1735_RED_A_01_ORTHO.TIF
 ~~~~
 
 4.) Create a directory called CandorChasma.
