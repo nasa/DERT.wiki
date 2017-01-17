@@ -2,4 +2,4 @@
 
 [DERT Sampler Video](http://byss.arc.nasa.gov/dert/DertSamplerLarge.m4v)
 
-[Terrain](http://github.com/nasa/dert/wiki/videos/Terrain.mv4)
+[Terrain](https://github.com/nasa/dert/wiki/videos/Terrain.mv4)
