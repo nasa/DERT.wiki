@@ -31,12 +31,12 @@ layerfactory -type=grayimage -file=DT1EA_001918_1735_001984_1735_U01.TIF -tilesi
 
 8.) Create a contour file with [gdal_contour] (http://www.gdal.org/gdal_contour.html):
 ~~~~
-gdal_contour –a elev –I 50 –f GeoJSON DTEEC_001918-1735-001984-1735-U01.IMG contour.json
+gdal_contour -a elev -I 50 -f GeoJSON DTEEC_001918_1735_001984_1735_U01.IMG contour.json
 ~~~~
 
 9.) Create a contour raster layer:
 ~~~~
-layerfactory –landscape=CandorChasma –file=contour.json –elevattrname=elev –color=0,0,192,255
+layerfactory -landscape=CandorChasma -file=contour.json -elevattrname=elev -color=0,0,192,255
 ~~~~
 
 10.) Reopen CandorChasma in DERT. Open the surface and layers view and add the contour layer to the scene.
@@ -45,12 +45,12 @@ layerfactory –landscape=CandorChasma –file=contour.json –elevattrname=elev
 
 11.) Create a roughness map with [gdaldem] (http://www.gdal.org/gdaldem.html):
 ~~~~
-gdaldem roughness DTEEC_001918-1735-001984-1735-U01.IMG roughness.tif
+gdaldem roughness DTEEC_001918_1735_001984_1735_U01.IMG roughness.tif
 ~~~~
 
 12.) Create a roughness field layer:
 ~~~~
-layerfactory –type=field –file=roughness.tif –tilesize=128 –landscape=CandorChasma
+layerfactory -type=field -file=roughness.tif -tilesize=128 -landscape=CandorChasma
 ~~~~
 
 13.) View CandorChasma in DERT. Add the roughness layer to the scene and change the color map to *default3*.
