@@ -39,7 +39,7 @@ DERT was developed for Mac OS X and Linux platforms provided they meet the follo
 
 ###Installation
 
-Prebuilt releases are available on the Release tab for this site. Additionally, versions that include the JPL SPICE kernels are available [here](Download).  These releases are built with the Java 1.8.0_112 JDK so the corresponding JRE is required to run them.  To install, download the the zip file for your platform and unzip it. You may place the resulting installation directory anywhere but keep its contents intact. See README.txt in this directory for more information.
+Prebuilt releases are available on the [Releases](https://github.com/nasa/DERT/Release) tab for this site. Additionally, versions that include the JPL SPICE kernels are available [here](Download).  These releases are built with the Java 1.8.0_112 JDK so the corresponding JRE is required to run them.  To install, download the the zip file for your platform and unzip it. You may place the resulting installation directory anywhere but keep its contents intact. See README.txt in this directory for more information.
 
 Install the Geospatial Data Abstraction Library (GDAL) if you plan to build landscapes.  This software is very useful for reading file metadata, file alignment, cropping and other data preparation tasks. You can find it [here](http://www.gdal.org).
 
