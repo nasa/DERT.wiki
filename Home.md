@@ -9,7 +9,7 @@ DERT was developed by the Autonomous Systems and Robotics Area of the Intelligen
 
 DERT was funded by the Mars Reconnaissance Orbiter (MRO) mission and developed in collaboration with members of the MRO Context Camera (CTX) science team. DERT is licensed under the NASA Open Source Agreement (NOSA).
 
-DERT simulates the DTM as a virtual world, attempting to stay true to dimension, light, and color. Using a mouse, the user may freely navigate throughout this world, viewing the terrain from any viewpoint. In addition to visualization, DERT provides:
+DERT simulates a DTM as a virtual world, attempting to stay true to dimension, light, and color. Using a mouse, the user may freely navigate throughout this world, viewing the terrain from any location. In addition to visualization, DERT provides:
 
 * Measurement tools for distance, slope, area, and volume
 * Artificial and solar light with positioning feature
@@ -23,17 +23,15 @@ DERT simulates the DTM as a virtual world, attempting to stay true to dimension,
 
 The term Digital Terrain Model refers to the combination of regularly sampled digital terrain elevation data, a Digital Elevation Model (DEM), with one or more co-registered orthogonally projected digital image overlays, or "ortho-images". Such models are typically generated photogrammetrically from orbital imagery, or directly from orbital lidar and radar altimetry data. Available data sets include those from NASA planetary missions such as Mars Reconnaissance Orbiter (MRO), Mars Global Surveyor (MGS), and Lunar Reconnaissance Orbiter (LRO), as well as those from the Landsat and Shuttle Radar Topography terrestrial missions.
 
-To maintain DERT's interactivity, DTMs must be converted into a multi-resolution file structure called a *landscape*. A landscape is a directory of co-registered layers, each of which contains a tiled raster pyramid. This pyramid consists of a quad-tree of tiles representing a raster file. Each branch of the quad-tree contains a tile covering one quarter of the area of its parent and at 4 times the detail. *LayerFactory*, a companion application, is provided to create landscape layer pyramids.
-
-DERT creates its virtual world from a landscape. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering.
+To maintain the interactivity of the virtual world, DERT uses a multi-resolution file structure called a *landscape*. A landscape is a directory of co-registered layers, each of which contains a tiled pyramid created from the original DTM rasters. This pyramid consists of a quad-tree of tiles representing a raster file. Each branch of the quad-tree contains a tile covering one quarter of the area of its parent and at 4 times the detail. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering. *LayerFactory*, a companion application, is provided to create landscape layer pyramids from raster files.
 
 See videos of DERT [here](Videos).
 
 ###System Requirements
 
-DERT is available for Mac OS X and Linux platforms provided they meet the following requirements:
+DERT was developed for Mac OS X and Linux platforms provided they meet the following requirements:
  
-* Mac OS X (10.7 or later) or Linux Red Hat 6
+* Mac OS X (El Capitan or later) or Linux Red Hat 6
 * 64 bit Java (1.7 or later)
 * At least 2G of RAM
 * OpenGL 2
@@ -41,9 +39,7 @@ DERT is available for Mac OS X and Linux platforms provided they meet the follow
 
 ###Installation
 
-Download the latest release for your operating system [here](Download) and unzip the file.  You may place the resulting installation directory anywhere but keep its contents intact. The path to DERT should not contain any spaces. Edit the *dert* script file to set the Java path and/or change the [memory allocation](#memAlloc).
-
-DERT may be installed in a central location for multiple users. Put the installation directory in the user's path.
+Prebuilt releases are available on the Release tab for this site. Additionally, versions that include the JPL SPICE kernels are available [here](Download).  These releases are built with the Java 1.8.0_112 JDK so the corresponding JRE is required to run them.  To install, download the the zip file for your platform and unzip it. You may place the resulting installation directory anywhere but keep its contents intact. See README.txt in this directory for more information.
 
 Install the Geospatial Data Abstraction Library (GDAL) if you plan to build landscapes.  This software is very useful for reading file metadata, file alignment, cropping and other data preparation tasks. You can find it [here](http://www.gdal.org).
 
@@ -53,23 +49,14 @@ A user guide is available [here](https://github.com/nasa/dert/blob/master/dert/d
 
 ###Usage
 
-* Mac with Java 1.7 or later: Double-click on the _dert_ app icon or run the _dert_ script found in the installation directory.
+* Mac: Double-click on the _dert_ app icon or run the _dert_ script found in the installation directory.
 * Linux: Run the _dert_ script found in the installation directory.
 
 To execute LayerFactory run the _layerfactory_ script found in the installation directory. See the user guide for a description of parameters.
 
-
-###<a name="memAlloc"/>Memory Allocation
-
-The maximum memory allocation for DERT is 2 GB and LayerFactory is set to 8 GB. Java will try to allocate this much virtual memory. The maximum memory can be modified by changing MAX_MEM in the dert and layerfactory scripts.
-
-To change the Mac app, right-click on dert.app, select "Show Package Contents" from the context menu. Open the Contents directory and double-click on Info.plist to edit. Open JVMOptions and change the -Xmx memory option. Save.
-
-
 ###Preferences
 
 There are a number of defaults defined in the dert.properties file. This file is used by both DERT and LayerFactory.  Changes to this file require restarting the application. In the Linux distribution, the dert.properties file is located in the installation directory. In the Mac OSX distribution look in *dert.app/Contents/Java* in the installation directory.
-
 
 ###Software Design
 
