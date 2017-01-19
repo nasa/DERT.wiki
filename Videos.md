@@ -11,3 +11,10 @@ DERT enables the user to navigate, measure, and place landmarks in remote terrai
 _Data: NASA/JPL/University of Arizona_ 
 
 [![Victoria Crater](https://img.youtube.com/vi/C9rb3w_ta8U/0.jpg)](https://www.youtube.com/watch?v=C9rb3w_ta8U) 
+
+## Candor Chasma Shadows
+DERT employs JPL's SPICE toolkit to enable the user to simulate shadows on remote terrain. Below is an animation demonstrating shadows in Candor Chasma, Mars.
+
+_Data: NASA/JPL/University of Arizona_ 
+
+[![Candor Chasma Shadows](https://img.youtube.com/vi/44LWWQ8AkEQ/0.jpg)](https://www.youtube.com/watch?v=44LWWQ8AkEQ) 
