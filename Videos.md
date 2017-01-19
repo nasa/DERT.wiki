@@ -56,8 +56,16 @@ _Data: NASA/JPL/University of Arizona_
 
 ****
 ## Gale Crater
-Given a GeoJSON file, DERT will draw LineStrings and Points. Below is an animation with reconstructed terrain of the Gale Crater, Mars demonstrating this capability as well as a search feature for these objects. 
+Given a GeoJSON file, DERT will draw LineStrings and Points referenced to a terrain. Below is an animation with reconstructed terrain of the MSL landing site in Gale Crater, Mars demonstrating this capability as well as a search feature for these objects. 
 
 _Data: NASA/JPL-CALTECH/University of Arizona/MSSS_ 
 
 [![Gale Crater](https://img.youtube.com/vi/rRe_EC3kd0U/0.jpg)](https://www.youtube.com/watch?v=rRe_EC3kd0U) 
+
+****
+## Grand Canyon
+This animation demonstrates the DERT path tool and its fly feature. Once a path has been created in DERT, the user may record an image sequence traversing the path. In this segment, we traverse a path through the Grand Canyon.
+
+_Data: USGS_ 
+
+[![Grand Canyon](https://img.youtube.com/vi/oyu_weu7AXU/0.jpg)](https://www.youtube.com/watch?v=oyu_weu7AXU) 
