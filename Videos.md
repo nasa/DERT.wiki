@@ -4,3 +4,10 @@ NASA orbiters offer intriguing views of the remote landscapes of our solar syste
 _Data: NASA/JPL/University of Arizona/USGS_ 
 
 [![Remote Terrain](https://img.youtube.com/vi/6m8VfYTTZqg/0.jpg)](https://www.youtube.com/watch?v=6m8VfYTTZqg) 
+
+## Victoria Crater
+DERT enables the user to navigate, measure, and place landmarks in remote terrain. Below is an animation demonstrating some of these features in Victoria Crater, Mars.
+
+_Data: NASA/JPL/University of Arizona_ 
+
+[![Remote Terrain](https://img.youtube.com/vi/C9rb3w_ta8U/0.jpg)](https://www.youtube.com/watch?v=C9rb3w_ta8U) 
