@@ -45,3 +45,11 @@ DERT provides a simulated artificial light that can be positioned interactively.
 _Data: NASA/GSFC/ASU_ 
 
 [![Lunar South Pole](https://img.youtube.com/vi/UIxIU3op1x4/0.jpg)](https://www.youtube.com/watch?v=UIxIU3op1x4) 
+
+****
+## Arabia Terra
+DERT provides several interactive terrain analysis tools including a profile, a cutting plane, and a camera. Below is an animation demonstrating these tools with a reconstructed terrain of the Arabia Terra, Mars. 
+
+_Data: NASA/JPL/University of Arizona 
+
+[![Arabia Terra](https://img.youtube.com/vi/nXM1lQ8dscM/0.jpg)](https://www.youtube.com/watch?v=nXM1lQ8dscM) 
