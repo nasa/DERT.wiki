@@ -13,7 +13,7 @@ _Data: NASA/JPL/University of Arizona_
 [![Victoria Crater](https://img.youtube.com/vi/C9rb3w_ta8U/0.jpg)](https://www.youtube.com/watch?v=C9rb3w_ta8U) 
 
 ## Candor Chasma Shadows
-DERT employs JPL's SPICE toolkit to enable the user to simulate shadows on remote terrain. Below is an animation demonstrating shadows in Candor Chasma, Mars.
+DERT employs the SPICE toolkit provided by JPL's Navigation and Ancillary Information Facility (NAIF) to enable the user to simulate shadows on remote terrain. Below is an animation demonstrating shadows in Candor Chasma, Mars.
 
 _Data: NASA/JPL/University of Arizona_ 
 
