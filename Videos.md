@@ -1,17 +1,20 @@
+****
 ## Remote Terrain
 NASA orbiters offer intriguing views of the remote landscapes of our solar system. Mars and Lunar orbiters as well as Earth satellites and space shuttle missions provide elevation data and orthoimagery. Below is an animation created in DERT of terrain reconstructed from data acquired from the HiRISE on Mars Reconnaissance Orbiter, LOLA and LROC instruments on Lunar Reconnaissance Orbiter, the space shuttle SRTM mission, and Landsat 8.
 
 _Data: NASA/JPL/University of Arizona/USGS_ 
 
-[![Remote Terrain](https://img.youtube.com/vi/6m8VfYTTZqg/0.jpg)](https://www.youtube.com/watch?v=6m8VfYTTZqg) 
+[![Remote Terrain](https://img.youtube.com/vi/6m8VfYTTZqg/0.jpg)](https://www.youtube.com/watch?v=6m8VfYTTZqg)    
 
+****
 ## Victoria Crater
 DERT enables the user to navigate, measure, and place landmarks in remote terrain. Below is an animation demonstrating some of these features in Victoria Crater, Mars.
 
 _Data: NASA/JPL/University of Arizona_ 
 
-[![Victoria Crater](https://img.youtube.com/vi/C9rb3w_ta8U/0.jpg)](https://www.youtube.com/watch?v=C9rb3w_ta8U) 
+[![Victoria Crater](https://img.youtube.com/vi/C9rb3w_ta8U/0.jpg)](https://www.youtube.com/watch?v=C9rb3w_ta8U)  
 
+****    
 ## Candor Chasma Shadows
 DERT employs the SPICE toolkit provided by JPL's Navigation and Ancillary Information Facility (NAIF) to enable the user to simulate shadows on remote terrain. Below is an animation demonstrating shadows in Candor Chasma, Mars.
 
@@ -19,7 +22,7 @@ _Data: NASA/JPL/University of Arizona_
 
 [![Candor Chasma Shadows](https://img.youtube.com/vi/44LWWQ8AkEQ/0.jpg)](https://www.youtube.com/watch?v=44LWWQ8AkEQ) 
 
-
+****
 ## Linne Crater
 DERT provides elevation contouring with an interactive color map, allowing users to adjust contours. Below is an animation demonstrating this feature and the computation of a volume of material surrounding Linne Crater, Moon.
 
