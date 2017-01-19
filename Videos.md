@@ -29,3 +29,11 @@ DERT provides elevation contouring with an interactive color map, allowing users
 _Data: NASA/GFSC/ASU_ 
 
 [![Linne Crater](https://img.youtube.com/vi/FmlauzDxIlM/0.jpg)](https://www.youtube.com/watch?v=FmlauzDxIlM) 
+
+****
+## Terra Cimmeria
+DERT provides layer opacity adjustment for viewing multiple layers concurrently. Below is an animation demonstrating two examples of this feature: first CRISM inferred chloride deposits are viewed with the ortho-image for Terra Cimmeria, Mars. Second, elevation values (red) are viewed concurrently with a slope values (green). 
+
+_Data: NASA/JPL/University of Arizona/JHUAPL_ 
+
+[![Terra Cimmeria](https://img.youtube.com/vi/owbk939TIKU/0.jpg)](https://www.youtube.com/watch?v=owbk939TIKU) 
