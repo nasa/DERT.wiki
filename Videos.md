@@ -21,7 +21,7 @@ _Data: NASA/JPL/University of Arizona_
 
 
 ## Linne Crater
-DERT provides an elevation map with an interactive color map allowing users to adjust the contours. Below is an animation demonstrating this feature and the computation of a volume of material surrounding Linne Crater, Moon.
+DERT provides elevation contouring with an interactive color map, allowing users to adjust contours. Below is an animation demonstrating this feature and the computation of a volume of material surrounding Linne Crater, Moon.
 
 _Data: NASA/GFSC/ASU_ 
 
