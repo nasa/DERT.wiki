@@ -37,3 +37,11 @@ DERT provides layer opacity adjustment for viewing multiple layers concurrently.
 _Data: NASA/JPL/University of Arizona/JHUAPL_ 
 
 [![Terra Cimmeria](https://img.youtube.com/vi/owbk939TIKU/0.jpg)](https://www.youtube.com/watch?v=owbk939TIKU) 
+
+****
+## Lunar South Pole
+DERT provides a simulated artificial light that can be positioned interactively. This feature, used along with surface shading and variable layer opacity can enhance detail sometimes difficult to see in an ortho-image. Below is an animation demonstrating this capability with a reconstructed terrain of the Lunar south pole. 
+
+_Data: NASA/GSFC/ASU_ 
+
+[![Lunar South Pole](https://img.youtube.com/vi/UIxIU3op1x4/0.jpg)](https://www.youtube.com/watch?v=UIxIU3op1x4) 
