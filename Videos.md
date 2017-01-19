@@ -10,4 +10,4 @@ DERT enables the user to navigate, measure, and place landmarks in remote terrai
 
 _Data: NASA/JPL/University of Arizona_ 
 
-[![Remote Terrain](https://img.youtube.com/vi/C9rb3w_ta8U/0.jpg)](https://www.youtube.com/watch?v=C9rb3w_ta8U) 
+[![Victoria Crater](https://img.youtube.com/vi/C9rb3w_ta8U/0.jpg)](https://www.youtube.com/watch?v=C9rb3w_ta8U) 
