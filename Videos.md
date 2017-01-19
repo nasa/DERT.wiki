@@ -50,6 +50,14 @@ _Data: NASA/GSFC/ASU_
 ## Arabia Terra
 DERT provides several interactive terrain analysis tools including a profile, a cutting plane, and a camera. Below is an animation demonstrating these tools with a reconstructed terrain of the Arabia Terra, Mars. 
 
-_Data: NASA/JPL/University of Arizona 
+_Data: NASA/JPL/University of Arizona_ 
 
 [![Arabia Terra](https://img.youtube.com/vi/nXM1lQ8dscM/0.jpg)](https://www.youtube.com/watch?v=nXM1lQ8dscM) 
+
+****
+## Gale Crater
+Given a GeoJSON file, DERT will draw LineStrings and Points. Below is an animation with reconstructed terrain of the Gale Crater, Mars demonstrating this capability as well as a search feature for these objects. 
+
+_Data: NASA/JPL-CALTECH/University of Arizona/MSSS_ 
+
+[![Gale Crater](https://img.youtube.com/vi/rRe_EC3kd0U/0.jpg)](https://www.youtube.com/watch?v=rRe_EC3kd0U) 
