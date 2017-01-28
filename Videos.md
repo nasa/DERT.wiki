@@ -58,9 +58,9 @@ _Data Credit: NASA/JPL/University of Arizona_
 ## Gale Crater
 Given a GeoJSON file, DERT will draw LineStrings and Points referenced to a terrain. Below is an animation with reconstructed terrain of the MSL landing site at Mount Sharp in Gale Crater, Mars demonstrating this capability as well as a search feature for these objects. 
 
-[![Gale Crater](https://img.youtube.com/vi/KSc_4xDn0uk/0.jpg)](https://www.youtube.com/watch?v=KSc_4xDn0uk) 
+[![Gale Crater](https://img.youtube.com/vi/23DxNqHnIOM/0.jpg)](https://www.youtube.com/watch?v=23DxNqHnIOM) 
 
-_Data Credit: NASA/JPL-CALTECH/MSL Science Team_ 
+_Data Credit: NASA/JPL-Caltech/MSL Science Team_ 
 
 ****
 ## Grand Canyon
