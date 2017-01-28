@@ -54,14 +54,14 @@ DERT provides several interactive terrain analysis tools including a profile, a 
 
 _Data Credit: NASA/JPL/University of Arizona_ 
 
-<!---****
+****
 ## Gale Crater
 Given a GeoJSON file, DERT will draw LineStrings and Points referenced to a terrain. Below is an animation with reconstructed terrain of the MSL landing site at Mount Sharp in Gale Crater, Mars demonstrating this capability as well as a search feature for these objects. 
 
-[![Gale Crater](https://img.youtube.com/vi/rRe_EC3kd0U/0.jpg)](https://www.youtube.com/watch?v=rRe_EC3kd0U) 
+[![Gale Crater](https://img.youtube.com/vi/KSc_4xDn0uk/0.jpg)](https://www.youtube.com/watch?v=KSc_4xDn0uk) 
 
-_Data Credit: NASA/JPL-CALTECH/University of Arizona/MSSS_ 
---->
+_Data Credit: NASA/JPL-CALTECH/MSL Science Team_ 
+
 ****
 ## Grand Canyon
 This animation demonstrates the DERT path tool and its fly feature. Once a path has been created in DERT, the user may record an image sequence traversing the path. In this segment, we traverse a path through the Grand Canyon.
