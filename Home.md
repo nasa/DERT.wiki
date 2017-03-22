@@ -107,5 +107,5 @@ See examples of how to use DERT [here](Examples).
 
 * Rendering: Ardor3D, JOGL - Ardor Labs, JogAmp [link](http://www.jogamp.org)
 * Lighting: SPICE - NASA Navigation and Ancillary Information Facility (NAIF) [link](http://naif.jpl.nasa.gov)
-* Cartographic Projection: Proj.4 - Gerald Evenden [link] (https://github.com/OSGeo/proj.4/wiki)
-* GeoTIFF File Access: libTIFF - Sam Leffler [link] (http://www.remotesensing.org/libtiff)
+* Cartographic Projection: Proj.4 - Gerald Evenden [link](https://github.com/OSGeo/proj.4/wiki)
+* GeoTIFF File Access: libTIFF - Sam Leffler [link](http://www.remotesensing.org/libtiff)
