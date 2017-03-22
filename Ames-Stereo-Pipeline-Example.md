@@ -2,7 +2,7 @@
 
 ## Mareotis Tholus
 
-1.) Download the orthoimage and DEM for "HiRISE East Mareotis Tholus (Full Sized)" from [here] (http://ti.arc.nasa.gov/tech/asr/intelligent-robotics/ngt/stereo-examples/).
+1.) Download the orthoimage and DEM for "HiRISE East Mareotis Tholus (Full Sized)" from [here](http://ti.arc.nasa.gov/tech/asr/intelligent-robotics/ngt/stereo-examples/).
 
 2.) Create a directory called MareotisTholus for the landscape.
 
