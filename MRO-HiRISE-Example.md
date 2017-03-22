@@ -1,14 +1,14 @@
-The [High Resolution Imaging Science Experiment (HiRISE)] (http://mars.nasa.gov/mro/mission/instruments/hirise/) rides aboard NASA's Mars Reconnaissance Orbiter. It is producing high resolution (1 meter/pixel) stereo images used to create digital elevation models and orthoimagery.
+The [High Resolution Imaging Science Experiment (HiRISE)](http://mars.nasa.gov/mro/mission/instruments/hirise/) rides aboard NASA's Mars Reconnaissance Orbiter. It is producing high resolution (1 meter/pixel) stereo images used to create digital elevation models and orthoimagery.
 
 ## Candor Chasma
 
 The CandorChasma files are found at the HiRISE [website] (http://hirise.lpl.arizona.edu/dtm/dtm.php?ID=PSP_001918_1735).
 
-1.) Download the [DEM] (http://hirise.lpl.arizona.edu/PDS/DTM/PSP/ORB_001900_001999/PSP_001918_1735_PSP_001984_1735/DTEEC_001918_1735_001984_1735_U01.IMG) file.
+1.) Download the [DEM](http://hirise.lpl.arizona.edu/PDS/DTM/PSP/ORB_001900_001999/PSP_001918_1735_PSP_001984_1735/DTEEC_001918_1735_001984_1735_U01.IMG) file.
 
-2.) Download the [orthoimage] (http://hirise.lpl.arizona.edu/PDS/DTM/PSP/ORB_001900_001999/PSP_001918_1735_PSP_001984_1735/PSP_001984_1735_RED_A_01_ORTHO.JP2) and [label] (http://hirise.lpl.arizona.edu/PDS/DTM/PSP/ORB_001900_001999/PSP_001918_1735_PSP_001984_1735/PSP_001984_1735_RED_A_01_ORTHO.LBL) files.
+2.) Download the [orthoimage](http://hirise.lpl.arizona.edu/PDS/DTM/PSP/ORB_001900_001999/PSP_001918_1735_PSP_001984_1735/PSP_001984_1735_RED_A_01_ORTHO.JP2) and [label](http://hirise.lpl.arizona.edu/PDS/DTM/PSP/ORB_001900_001999/PSP_001918_1735_PSP_001984_1735/PSP_001984_1735_RED_A_01_ORTHO.LBL) files.
 
-3.) Convert the orthoimage to GeoTIFF with [gdal_translate] (http://www.gdal.org/gdal_translate.html) (see Appendix D in the DERT user guide for further information).
+3.) Convert the orthoimage to GeoTIFF with [gdal_translate](http://www.gdal.org/gdal_translate.html) (see Appendix D in the DERT user guide for further information).
 ~~~~
 gdal_translate -mo “AREA_OR_POINT=Point” PSP_001984_1735_RED_A_01_ORTHO.LBL PSP_001984_1735_RED_A_01_ORTHO.TIF
 ~~~~
@@ -29,7 +29,7 @@ layerfactory -type=grayimage -file=DT1EA_001918_1735_001984_1735_U01.TIF -tilesi
 
 [[images/CandorChasma.png]]
 
-8.) Create a contour file with [gdal_contour] (http://www.gdal.org/gdal_contour.html):
+8.) Create a contour file with [gdal_contour](http://www.gdal.org/gdal_contour.html):
 ~~~~
 gdal_contour -a elev -I 50 -f GeoJSON DTEEC_001918_1735_001984_1735_U01.IMG contour.json
 ~~~~
