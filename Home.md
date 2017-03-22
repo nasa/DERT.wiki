@@ -1,7 +1,7 @@
 
 ![](https://github.com/nasa/dert/blob/master/dert/html/images/dert_small.png)
 
-##Desktop Exploration of Remote Terrain
+## Desktop Exploration of Remote Terrain
 
 Desktop Exploration of Remote Terrain (DERT) is a software tool for exploring large Digital Terrain Models (DTMs) in 3D. It aids in understanding topography and spatial relationships of terrain features, as well as performing simple analysis tasks relevant to the planetary science community.
 
@@ -27,7 +27,7 @@ To maintain the interactivity of the virtual world, DERT uses a multi-resolution
 
 See videos of DERT [here](Videos).
 
-###System Requirements
+### System Requirements
 
 DERT was developed for Mac OS X and Linux platforms provided they meet the following requirements:
  
@@ -37,33 +37,33 @@ DERT was developed for Mac OS X and Linux platforms provided they meet the follo
 * OpenGL 2
 * 3 button mouse (see user guide for Mac trackpad instructions)
 
-###Installation
+### Installation
 
 Prebuilt releases are available on the [releases](https://github.com/nasa/DERT/releases) tab for this site. Additionally, versions that include the JPL SPICE kernels are available [here](Download).  These releases are built with the Java 1.8.0_112 JDK so the corresponding JRE is required to run them.  To install, download the the zip file for your platform and unzip it. You may place the resulting installation directory anywhere but keep its contents intact. See README.txt in this directory for more information.
 
 Install the Geospatial Data Abstraction Library (GDAL) if you plan to build landscapes.  This software is very useful for reading file metadata, file alignment, cropping and other data preparation tasks. You can find it [here](http://www.gdal.org).
 
-###Documentation
+### Documentation
 
 A user guide is available [here](https://github.com/nasa/dert/blob/master/dert/doc/DERT_UserGuide.pdf) and also distributed with the release.
 
-###Usage
+### Usage
 
 * Mac: Double-click on the _dert_ app icon or run the _dert_ script found in the installation directory.
 * Linux: Run the _dert_ script found in the installation directory.
 
 To execute LayerFactory run the _layerfactory_ script found in the installation directory. See the user guide for a description of parameters.
 
-###Preferences
+### Preferences
 
 There are a number of defaults defined in the dert.properties file. This file is used by both DERT and LayerFactory.  Changes to this file require restarting the application. In the Linux distribution, the dert.properties file is located in the installation directory. In the Mac OSX distribution look in *dert.app/Contents/Java* in the installation directory.
 
-###Software Design
+### Software Design
 
 DERT is written in Java and uses several third party libraries for rendering, cartographic projection, file access, and lighting. These C libraries are wrapped with the Java Native Interface. See the [software design](https://github.com/nasa/DERT/blob/master/dert/doc/DERT_SoftwareDesign.pdf) for more information.
 
 
-###DTM Resources
+### DTM Resources
 
 DTMs from the Mars Reconnaissance Orbiter HiRISE instrument can be found [here](http://hirise.lpl.arizona.edu/dtm/index.php?page=1).
 
@@ -74,28 +74,28 @@ Additional [MRO data sets](http://wwwpds.wustl.edu/missions/mro/default.htm) as 
 SRTM and Landsat data sets can be found at [USGS EarthExplorer](http://earthexplorer.usgs.gov).
 
 
-###Examples
+### Examples
 
 See examples of how to use DERT [here](Examples).
 
 
-###Acknowledgements
+### Acknowledgements
 
-####Original Concept
+#### Original Concept
 
 * Viz Team, Intelligent Robotics Group, NASA Ames Research Center
 
-####Funding
+#### Funding
 
 * Mars Reconnaissance Orbiter Project (MRO)
 
-####Advice, Preliminary Testing, and Feedback
+#### Advice, Preliminary Testing, and Feedback
 
 * MRO Context Camera Science Team
 * NASA Intelligent Systems Antares Team
 * NASA Intelligent Systems MapMakers Team
 
-####Software Technique Funding
+#### Software Technique Funding
 
 * Applied Information Systems Research Program (AISRP)
 * Phoenix Mars Lander Project (PML)
@@ -103,7 +103,7 @@ See examples of how to use DERT [here](Examples).
 * Mars Science Laboratory Project (MSL)
 * Lunar Atmosphere and Dust Environment Explorer Project (LADEE)
 
-####Software Support Libraries (Open Source)
+#### Software Support Libraries (Open Source)
 
 * Rendering: Ardor3D, JOGL - Ardor Labs, JogAmp [link](http://www.jogamp.org)
 * Lighting: SPICE - NASA Navigation and Ancillary Information Facility (NAIF) [link](http://naif.jpl.nasa.gov)
