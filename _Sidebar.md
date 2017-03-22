@@ -1,9 +1,9 @@
-**[Home] (https://www.github.com/nasa/dert/wiki)**
+**[Home](https://www.github.com/nasa/dert/wiki)**
 
-**[Download] (Download)**
+**[Download](Download)**
 
-**[User Guide] (https://github.com/nasa/dert/blob/master/dert/doc/DERT_UserGuide.pdf)**
+**[User Guide](https://github.com/nasa/dert/blob/master/dert/doc/DERT_UserGuide.pdf)**
 
-**[Videos] (Videos)**
+**[Videos](Videos)**
 
-**[Examples] (Examples)**
+**[Examples](Examples)**
