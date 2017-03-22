@@ -1,4 +1,4 @@
-[Earth Explorer] (http://earthexplorer.usgs.gov) is a USGS website that allows users to search for and download imagery and other cartographic data products.
+[Earth Explorer](http://earthexplorer.usgs.gov) is a USGS website that allows users to search for and download imagery and other cartographic data products.
 
 ## Mount Everest
 
