@@ -1,14 +1,14 @@
-The [Compact Reconnaissance Imaging Spectrometer for Mars (CRISM)] (http://mars.nasa.gov/mro/mission/instruments/crismcompactreconnaissanceimagingspectrometerformars/) is part of the instrument suite of NASA's Mars Reconnaissance Orbiter (MRO). It is multispectral and has a resolution of about 18 meters/pixel. 
+The [Compact Reconnaissance Imaging Spectrometer for Mars (CRISM)](http://mars.nasa.gov/mro/mission/instruments/crismcompactreconnaissanceimagingspectrometerformars/) is part of the instrument suite of NASA's Mars Reconnaissance Orbiter (MRO). It is multispectral and has a resolution of about 18 meters/pixel. 
 
 ## Terra Cimmeria Inferred Chloride Deposits
 
 1.) Download the following files:
 
-  [DTEEC_021689_1475_020832_1475_A01.IMG] (http://www.uahirise.org/PDS/DTM/ESP/ORB_021600_021699/ESP_021689_1475_ESP_020832_1475/DTEEC_021689_1475_020832_1475_A01.IMG)
+  [DTEEC_021689_1475_020832_1475_A01.IMG](http://www.uahirise.org/PDS/DTM/ESP/ORB_021600_021699/ESP_021689_1475_ESP_020832_1475/DTEEC_021689_1475_020832_1475_A01.IMG)
 
-  [ESP_021689_1475_RED_A_01_ORTHO.JP2] (http://www.uahirise.org/PDS/DTM/ESP/ORB_021600_021699/ESP_021689_1475_ESP_020832_1475/ESP_021689_1475_RED_A_01_ORTHO.JP2)
+  [ESP_021689_1475_RED_A_01_ORTHO.JP2](http://www.uahirise.org/PDS/DTM/ESP/ORB_021600_021699/ESP_021689_1475_ESP_020832_1475/ESP_021689_1475_RED_A_01_ORTHO.JP2)
 
-  [ESP_021689_1475_RED_A_01_ORTHO.LBL] (http://www.uahirise.org/PDS/DTM/ESP/ORB_021600_021699/ESP_021689_1475_ESP_020832_1475/ESP_021689_1475_RED_A_01_ORTHO.LBL)
+  [ESP_021689_1475_RED_A_01_ORTHO.LBL](http://www.uahirise.org/PDS/DTM/ESP/ORB_021600_021699/ESP_021689_1475_ESP_020832_1475/ESP_021689_1475_RED_A_01_ORTHO.LBL)
 
   [frt00008573_07_brchlj_mtr3.img](http://pds-geosciences.wustl.edu/mro/mro-m-crism-5-rdr-mptargeted-v1/mrocr_4001/browse/2007/2007_294/frt00008573/frt00008573_07_brchlj_mtr3.img)
 
