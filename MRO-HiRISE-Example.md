@@ -31,7 +31,8 @@ layerfactory -type=grayimage -file=DT1EA_001918_1735_001984_1735_U01.TIF -tilesi
 
 8.) Create a contour file with [gdal_contour](http://www.gdal.org/gdal_contour.html):
 ~~~~
-gdal_contour -a elev -I 50 -f GeoJSON DTEEC_001918_1735_001984_1735_U01.IMG contour.json
+gdalwarp -t_srs '+proj=longlat +a=3396190.0 +b=3396190.0 +no_defs' DTEEC_001918_1735_001984_1735_U01.IMG unprojected_dem.tif
+gdal_contour -a elev -I 50 -f GeoJSON unprojected_dem.tif contour.json
 ~~~~
 
 9.) Create a contour raster layer:
