@@ -16,7 +16,7 @@ DERT simulates a DTM as a virtual world, attempting to stay true to dimension, l
 * Shadows
 * Multiple orthoimage overlays with adjustable transparency
 * Landmarks
-* Terrain profile
+* Elevation profile
 * Cutting plane with terrain difference map
 * Through-the-lens view from a camera located on the terrain surface
 * Terrain height exaggeration
