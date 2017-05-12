@@ -18,4 +18,4 @@ A couple of useful tools for finding planetary DTM data are the orbital data exp
 
 [National Map](USGS-National-Map-Example)
 
-[USARC](U.S.-Antarctic-Resource_Center-Example)
+[USARC](U.S.-Antarctic-Resource-Center-Example)
