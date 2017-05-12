@@ -16,3 +16,9 @@ layer factory -type=elevation -file=dem.tif -landscape=Antarctica -tilesize=128 
 
 4.) View Antarctica in DERT.
 
+5.) Open the lighting view and set the light to Solar to see the lighting at the South Pole.
+
+6.) Add an Elevation Map Layer to the landscape.
+
+[[images/Antarctica.png]]
+
