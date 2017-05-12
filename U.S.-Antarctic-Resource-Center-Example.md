@@ -11,7 +11,7 @@ gdal_merge.py -n -9999 -a_nodata -9999 beacon/beacon_atm_2001_dem_v5.tif arena/a
 
 3.) Create a landscape with LayerFactory.
 ~~~~
-layer factory -type=elevation -file=dem.tif -landscape=Antarctica -tilesize=128 -missing=-9999
+layerfactory -type=elevation -file=dem.tif -landscape=Antarctica -tilesize=128 -missing=-9999
 ~~~~
 
 4.) View Antarctica in DERT.
