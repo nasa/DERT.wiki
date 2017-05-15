@@ -6,7 +6,7 @@ A couple of useful tools for finding planetary DTM data are the orbital data exp
 
 [Earth Explorer](Earth-Explorer-Example): View Mount Everest with data from the USGS Earth Explorer website.
 
-[LRO LOLA and LROC](LRO-LOLA-and-LROC-Example)
+[LRO LOLA and LROC](LRO-LOLA-and-LROC-Example): View Giordano Bruno crater with data from Lunar Reconnaissance Orbiter.
 
 [MEX HRSC](Mars-Express-HRSC-Example)
 
