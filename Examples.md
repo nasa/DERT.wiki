@@ -8,14 +8,14 @@ A couple of useful tools for finding planetary DTM data are the orbital data exp
 
 [LRO LOLA and LROC](LRO-LOLA-and-LROC-Example): View Giordano Bruno crater with data from Lunar Reconnaissance Orbiter.
 
-[MEX HRSC](Mars-Express-HRSC-Example)
+[MEX HRSC](Mars-Express-HRSC-Example): View Ius Chasma with data from ESA's Mars Express.
 
 [MRO Context Camera(CTX)](MRO-CTX-Example)
 
-[MRO CRISM and HiRISE](MRO-CRISM-And-HiRISE-Example)
+[MRO CRISM and HiRISE](MRO-CRISM-And-HiRISE-Example): View Terra Cimmeria with inferred chloride deposits.
 
-[MRO HiRISE](MRO-HiRISE-Example)
+[MRO HiRISE](MRO-HiRISE-Example): View Candor Chasma with data from Mars Reconnaissance Orbiter.
 
-[National Map](USGS-National-Map-Example)
+[National Map](USGS-National-Map-Example): View the Grand Canyon with data from the USGS National Map.
 
-[USARC](U.S.-Antarctic-Resource-Center-Example)
+[USARC](U.S.-Antarctic-Resource-Center-Example): View Beacon and Arena valleys near McMurdo Sound with data from the U.S. Antarctic Resource Center.
