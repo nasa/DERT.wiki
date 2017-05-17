@@ -1,5 +1,7 @@
 NASA's [Lunar Reconnaissance Orbiter (LRO)](http://www.nasa.gov/mission_pages/LRO/spacecraft/index.html) carries the Lunar Orbiter Laser Altimeter (LOLA) and the Lunar Reconnaissance Orbiter Camera (LROC).  These instruments provide the data products for a lunar digital terrain model.
 
+Data Credit: NASA/GSFC/ASU
+
 ## Giordano Bruno Crater
 
 1.) Download the following data products:
