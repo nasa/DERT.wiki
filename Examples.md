@@ -10,7 +10,7 @@ A couple of useful tools for finding planetary DTM data are the orbital data exp
 
 [MEX HRSC](Mars-Express-HRSC-Example): View Ius Chasma with data from ESA's Mars Express.
 
-[MRO Context Camera(CTX)](MRO-CTX-Example)
+[MRO Context Camera(CTX)](MRO-CTX-Example): View the Curiosity landing site.
 
 [MRO CRISM and HiRISE](MRO-CRISM-And-HiRISE-Example): View Terra Cimmeria with inferred chloride deposits.
 
