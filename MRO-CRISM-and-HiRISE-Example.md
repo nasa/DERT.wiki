@@ -1,5 +1,7 @@
 The [Compact Reconnaissance Imaging Spectrometer for Mars (CRISM)](http://mars.nasa.gov/mro/mission/instruments/crismcompactreconnaissanceimagingspectrometerformars/) is part of the instrument suite of NASA's Mars Reconnaissance Orbiter (MRO). It is multispectral and has a resolution of about 18 meters/pixel. 
 
+Data Credit: NASA/JPL/University of Arizona/JHUAPL
+
 ## Terra Cimmeria Inferred Chloride Deposits
 
 1.) Download the following files:
