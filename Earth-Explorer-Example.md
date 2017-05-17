@@ -1,5 +1,7 @@
 [Earth Explorer](http://earthexplorer.usgs.gov) is a USGS website that allows users to search for and download imagery and other cartographic data products.
 
+Data Credit: USGS
+
 ## Mount Everest
 
 1.) Go to [Earth Explorer](http://earthexplorer.usgs.gov/) and type in "Mount Everest" in the _Address/Place_ field. Press _Show_ and then click on the _Mount Everest_ link.
