@@ -1,5 +1,7 @@
 The United States Antarctic Resource Center (USARC) is a joint effort of the USGS National Mapping Division and the National Science Foundation United States Antarctic Program. Download digital elevation models of places in the Antarctic from their website https://usarc.usgs.gov.
 
+Data Credit: USARC
+
 Here is an example of the Beacon and Arena valleys located near McMurdo Sound.
 
 1.) Go to [USARC](https://usarc.usgs.gov/lidar_dload.shtml) and download and unzip the data for Beacon and Arena.
