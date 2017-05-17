@@ -6,7 +6,7 @@ Data Credit: NASA/JPL-Caltech/MSL Science Team
 
 This digital terrain model contains some HiRISE elements as well as CTX.
 
-1. Download the files MSL_Gale_DEM_Mosaic_1m_v3.tif and MSL_Gale_Orthophoto_Mosaic_25cm_v3.tif from https://astrogeology.usgs.gov.
+1. Download the files MSL_Gale_DEM_Mosaic_1m_v3.tif and MSL_Gale_Orthophoto_Mosaic_25cm_v3.tif from https://astrogeology.usgs.gov/search/map/Mars/MarsScienceLaboratory/Mosaics/MSL_Gale_DEM_Mosaic_10m.
 
 2. The width of the DEM is slightly over the power of 2 value of 32768 so we will crop it to save disk space.
 
