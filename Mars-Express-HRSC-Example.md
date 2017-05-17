@@ -1,5 +1,7 @@
 The [High Resolution Stereo Camera (HRSC)](http://www.esa.int/spaceinimages/Images/2004/01/The_High_Resolution_Stereo_Camera_HRSC) rides aboard ESA's Mars Express.  It is imaging the full planet in color and 3D with a resolution of about 10 meters/pixel.
 
+Data Credit: ESA/Freie Universität Berlin, Germany
+
 ## Ius Chasma
 
 1.) Download the following files:
