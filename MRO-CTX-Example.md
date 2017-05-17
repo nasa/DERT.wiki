@@ -1,5 +1,7 @@
 The [Context Camera (CTX)](http://mars.nasa.gov/mro/mission/instruments/ctx/) rides aboard NASA's Mars Reconnaissance Orbiter (MRO). This camera has a resolution of 6 meters/pixel.
 
+Data Credit: NASA/JPL-Caltech/MSL Science Team
+
 ### Mars Science Lab Landing Site
 
 This digital terrain model contains some HiRISE elements as well as CTX.
