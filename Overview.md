@@ -12,6 +12,8 @@ DERT attempts to maintain a balance between visual capabilities and performance 
 
 A companion application called LayerFactory converts each DTM layer into an image pyramid. DTM file formats include PDS and GeoTIFF, both supported by widely available GIS tools. Image pyramid tiles are written as PNG format using lossless compression. LayerFactory does not modify the data except for generating lower resolution files for the pyramid by averaging the original file. Otherwise, scale and color remain true. Together, all of the layers constitute a Landscape. The DERT website provides examples of creating landscapes using data from a number of sources including MRO, LRO, Mars Express, SRTM, and Landsat.
 
+[[images/DataPrep.png]]
+
 ### Navigation
 
 DERT uses the ENU coordinate system where the +X axis represents East, +Y axis is North, and +Z axis is up.  Navigation is performed by moving the viewpoint with the mouse including translation along the terrain, pan and tilt rotation around a center point, dolly to and from the center point, and viewpoint camera zoom. An overlay lists navigational field values and a compass provides the current bearing of the viewpoint. Tilt is constrained to a maximum of 180 degrees to avoid disorientation and a home button returns the viewpoint to the default overhead position. In addition to mouse navigation, a user may “seek” an object, moving the viewpoint to that object’s vicinity.
