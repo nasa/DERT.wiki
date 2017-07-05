@@ -46,6 +46,9 @@ Landmark map elements including Placemarks, Figures, and Billboards provide opti
 
 The Scale Bar map element provides a 3D map scale object. It does not auto-scale with the viewpoint but can be given a custom size and orientation. When dragged with the mouse, all map elements follow the terrain.  This feature provides 3D movement with a familiar 2D interface and reduced user disorientation.
 
+Below are some examples of map elements including a pushpin placemark, three figures (cone, box, and teapot), a billboard, and a scale bar. The green marble is in the background.
+
+
 [[images/Landmarks.jpg]]
 
 ### Camera
