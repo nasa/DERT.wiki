@@ -31,3 +31,16 @@ DERT permits 7 different co-registered layers to be draped on the terrain surfac
 
 DERT simulates two types of interactive lights: solar and artificial. The artificial light is controlled by changing its elevation and azimuth directly whereas the solar light is controlled by time. JPL’s SPICE library is used to determine the position of the Sun relative to the landscape. The solar option provides realistic lighting and shadows whereas the artificial light provides the user with complete interactive control of lighting aspects for tasks such as hill shading. Shadow rendering is implemented with a shadow map technique. The resolution of the shadow map is configured by entering the center and radius of the region to be shadowed.
 
+### Landmarks
+
+Landmark map elements including Placemarks, Figures, and Billboards provide options for annotating the landscape and can be added with a single click at the desired location. For visibility, each will auto-scale as the viewpoint changes. A placemark represents a location with a 2D icon of either a pushpin or a flag.  A figure is a 3D object that has depth and will cast shadows. A billboard positions a user-provided image in the landscape. The placemark and billboard landmarks always face the viewpoint. The green marble is a special landmark that appears at the last location of a mouse single-click in the terrain. Information about that location is provided in a separate window.
+
+The Scale Bar map element provides a 3D map scale object. It does not auto-scale with the viewpoint but can be given a custom size and orientation. When dragged with the mouse, all map elements follow the terrain.  This feature provides 3D movement with a familiar 2D interface and reduced user disorientation.
+
+### Camera
+
+This map element simulates a camera placed at a location in the landscape and provides a separate view of the terrain as would be seen through its lens. The camera can be raised, panned, and tilted. Point the camera at a specified location and obtain the distance to that point. The camera footprint or viewshed may be displayed as a layer. The viewshed is the part of the footprint that is not obscured and will appear in a camera image. It is basically the opposite of a shadow map and is implemented in a similar manner. 
+
+### Plane
+
+This special tool provides an interactive cutting plane with an optional map of elevation difference from the plane to the underlying terrain.  The plane is defined by 3 points that can be manipulated to align with terrain features such as strata.  The plane also reports strike and dip values.
