@@ -20,18 +20,25 @@ DERT uses the ENU coordinate system where the +X axis represents East, +Y axis i
 
 There are three different navigational modes: model-centric, first-person, and map. Model-centric (the default) translates along the plane of the terrain and rotates about a point at the center of the screen. Where this mode manipulates the landscape from above, first-person puts the user on the terrain surface. Translation in this mode follows the terrain surface and rotation is around the viewpoint. In map mode, the view is orthographic. Rotation is not allowed and translation occurs in the X/Y plane. 
 
+[[images/Navigation.png]]
 
 ### Measurement
 
 DERT provides several interactive methods for measuring the landscape.  The Tape Measure tool performs a point to point measurement of distance, elevation change, slope, and bearing. The Profile tool graphs a profile of the terrain along a transect. The Path tool estimates distance along a path and surface area and volume for an enclosed polygon. Three types of grids are available as well. Below are a variety of tools displayed with Victoria Crater including a radial grid (yellow), Cartesian grid (green), a path (magenta), a profile (blue), and the tape measure (red). The location of the red line in the profile graph is matched by the green marble in the crater. A white surface grid drapes the entire DTM.
 
+[[images/Measurement.png]]
+
 ### Layers
 
 DERT permits 7 different co-registered layers to be draped on the terrain surface simultaneously. These layers include orthoimages, color mapped elevation derivatives, color mapped ortho-fields, and camera footprints and viewsheds. Elevation derivatives include elevation, slope, and aspect. Ortho-fields are single component images that require a color map to visualize. Color maps are loaded from customizable text files and their ranges can be adjusted interactively. Opacity may be adjusted for each layer or distributed so that all layers contribute equally. 
 
+[[images/Layers.png]]
+
 ### Lighting and Shadows
 
 DERT simulates two types of interactive lights: solar and artificial. The artificial light is controlled by changing its elevation and azimuth directly whereas the solar light is controlled by time. JPL’s SPICE library is used to determine the position of the Sun relative to the landscape. The solar option provides realistic lighting and shadows whereas the artificial light provides the user with complete interactive control of lighting aspects for tasks such as hill shading. Shadow rendering is implemented with a shadow map technique. The resolution of the shadow map is configured by entering the center and radius of the region to be shadowed.
+
+[[images/LightingAndShadows.png]]
 
 ### Landmarks
 
@@ -39,10 +46,16 @@ Landmark map elements including Placemarks, Figures, and Billboards provide opti
 
 The Scale Bar map element provides a 3D map scale object. It does not auto-scale with the viewpoint but can be given a custom size and orientation. When dragged with the mouse, all map elements follow the terrain.  This feature provides 3D movement with a familiar 2D interface and reduced user disorientation.
 
+[[images/Landmarks.jpg]]
+
 ### Camera
 
 This map element simulates a camera placed at a location in the landscape and provides a separate view of the terrain as would be seen through its lens. The camera can be raised, panned, and tilted. Point the camera at a specified location and obtain the distance to that point. The camera footprint or viewshed may be displayed as a layer. The viewshed is the part of the footprint that is not obscured and will appear in a camera image. It is basically the opposite of a shadow map and is implemented in a similar manner. 
 
+[[images/Camera.png]]
+
 ### Plane
 
 This special tool provides an interactive cutting plane with an optional map of elevation difference from the plane to the underlying terrain.  The plane is defined by 3 points that can be manipulated to align with terrain features such as strata.  The plane also reports strike and dip values.
+
+[[images/ArabiaTerra_Plane.jpg]]
