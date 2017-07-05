@@ -6,6 +6,6 @@
 
 **[User Guide](https://github.com/nasa/dert/blob/master/dert/doc/DERT_UserGuide.pdf)**
 
-**[Videos](Videos)**
+**[Demos](Videos)**
 
 **[Examples](Examples)**
