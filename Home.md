@@ -25,7 +25,7 @@ The term Digital Terrain Model refers to the combination of regularly sampled di
 
 To maintain the interactivity of the virtual world, DERT uses a multi-resolution file structure called a *landscape*. A landscape is a directory of co-registered layers, each of which contains a tiled pyramid created from the original DTM rasters. This pyramid consists of a quad-tree of tiles representing a raster file. Each branch of the quad-tree contains a tile covering one quarter of the area of its parent and at 4 times the detail. As the user navigates through the world, near tiles are replaced with those of higher resolution while far tiles are replaced with those of less detail. Tile edges are stitched together before rendering. *LayerFactory*, a companion application, is provided to create landscape layer pyramids from raster files.
 
-See videos of DERT [here](Videos).
+See demonstrations of DERT [here](Videos).
 
 ### System Requirements
 
