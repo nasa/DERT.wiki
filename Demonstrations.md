@@ -1,3 +1,5 @@
+The following short films show some of the capabilities of DERT.  Click on the image to start the animation.
+
 ****
 ## Remote Terrain
 NASA orbiters offer intriguing views of the remote landscapes of our solar system. Mars and Lunar orbiters as well as Earth satellites and space shuttle missions provide elevation data and orthoimagery. Below is an animation created in DERT of terrain reconstructed from data acquired from the HiRISE on Mars Reconnaissance Orbiter, LOLA and LROC instruments on Lunar Reconnaissance Orbiter, the space shuttle SRTM mission, and Landsat 8.
